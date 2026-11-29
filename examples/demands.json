@@ -1,0 +1,703 @@
+{
+  "schema_version": 1,
+  "seed": 43,
+  "scale": 0.65,
+  "demands": [
+    {
+      "id": "D00001",
+      "source": "HQ",
+      "target": "L2-01",
+      "amount": 10.63055,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00002",
+      "source": "HQ",
+      "target": "L2-02",
+      "amount": 8.807752,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00003",
+      "source": "HQ",
+      "target": "L3-01",
+      "amount": 11.38502,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00004",
+      "source": "HQ",
+      "target": "L3-02",
+      "amount": 9.086523,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00005",
+      "source": "HQ",
+      "target": "L3-03",
+      "amount": 8.572633,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00006",
+      "source": "HQ",
+      "target": "L3-04",
+      "amount": 11.847851,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00007",
+      "source": "HQ",
+      "target": "L3-05",
+      "amount": 11.091471,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00008",
+      "source": "HQ",
+      "target": "L4-01",
+      "amount": 6.574267,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00009",
+      "source": "HQ",
+      "target": "L4-04",
+      "amount": 5.946796,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00010",
+      "source": "HQ",
+      "target": "L4-05",
+      "amount": 9.068622,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00011",
+      "source": "HQ",
+      "target": "L4-07",
+      "amount": 9.152073,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00012",
+      "source": "HQ",
+      "target": "L4-08",
+      "amount": 8.140016,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00013",
+      "source": "HQ",
+      "target": "L4-09",
+      "amount": 5.677443,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00014",
+      "source": "L2-01",
+      "target": "L3-03",
+      "amount": 7.049578,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00015",
+      "source": "L2-01",
+      "target": "L4-02",
+      "amount": 5.838288,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00016",
+      "source": "L2-01",
+      "target": "L4-05",
+      "amount": 5.350235,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00017",
+      "source": "L2-01",
+      "target": "L4-07",
+      "amount": 7.011471,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00018",
+      "source": "L2-01",
+      "target": "L4-09",
+      "amount": 5.675323,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00019",
+      "source": "L2-01",
+      "target": "L4-10",
+      "amount": 3.567242,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00020",
+      "source": "L2-02",
+      "target": "HQ",
+      "amount": 12.759561,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00021",
+      "source": "L2-02",
+      "target": "L3-01",
+      "amount": 5.173626,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00022",
+      "source": "L2-02",
+      "target": "L3-05",
+      "amount": 7.626086,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00023",
+      "source": "L2-02",
+      "target": "L4-02",
+      "amount": 3.261215,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00024",
+      "source": "L2-02",
+      "target": "L4-05",
+      "amount": 6.798839,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00025",
+      "source": "L2-02",
+      "target": "L4-06",
+      "amount": 5.382982,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00026",
+      "source": "L2-02",
+      "target": "L4-07",
+      "amount": 2.797465,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00027",
+      "source": "L2-02",
+      "target": "L4-08",
+      "amount": 7.298357,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00028",
+      "source": "L2-02",
+      "target": "L4-10",
+      "amount": 6.419872,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00029",
+      "source": "L3-02",
+      "target": "HQ",
+      "amount": 7.230502,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00030",
+      "source": "L3-02",
+      "target": "L3-05",
+      "amount": 3.988944,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00031",
+      "source": "L3-02",
+      "target": "L4-05",
+      "amount": 3.57648,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00032",
+      "source": "L3-03",
+      "target": "HQ",
+      "amount": 5.412204,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00033",
+      "source": "L3-03",
+      "target": "L4-06",
+      "amount": 6.236099,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00034",
+      "source": "L3-03",
+      "target": "L4-07",
+      "amount": 5.836717,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00035",
+      "source": "L3-03",
+      "target": "L4-10",
+      "amount": 1.627953,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00036",
+      "source": "L3-04",
+      "target": "HQ",
+      "amount": 7.23688,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00037",
+      "source": "L3-04",
+      "target": "L2-01",
+      "amount": 5.593361,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00038",
+      "source": "L3-04",
+      "target": "L3-02",
+      "amount": 2.171761,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00039",
+      "source": "L3-04",
+      "target": "L4-02",
+      "amount": 6.257359,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00040",
+      "source": "L3-04",
+      "target": "L4-03",
+      "amount": 3.761101,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00041",
+      "source": "L3-05",
+      "target": "HQ",
+      "amount": 12.315389,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00042",
+      "source": "L3-05",
+      "target": "L4-07",
+      "amount": 3.162475,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00043",
+      "source": "L4-01",
+      "target": "L2-01",
+      "amount": 7.722864,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00044",
+      "source": "L4-01",
+      "target": "L3-03",
+      "amount": 5.127338,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00045",
+      "source": "L4-01",
+      "target": "L3-05",
+      "amount": 4.377436,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00046",
+      "source": "L4-01",
+      "target": "L4-04",
+      "amount": 3.914137,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00047",
+      "source": "L4-02",
+      "target": "L2-01",
+      "amount": 5.007678,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00048",
+      "source": "L4-02",
+      "target": "L2-02",
+      "amount": 7.773174,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00049",
+      "source": "L4-02",
+      "target": "L3-01",
+      "amount": 5.685873,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00050",
+      "source": "L4-02",
+      "target": "L3-03",
+      "amount": 1.121947,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00051",
+      "source": "L4-02",
+      "target": "L4-03",
+      "amount": 4.349772,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00052",
+      "source": "L4-03",
+      "target": "HQ",
+      "amount": 12.07699,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00053",
+      "source": "L4-03",
+      "target": "L4-01",
+      "amount": 3.552771,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00054",
+      "source": "L4-03",
+      "target": "L4-09",
+      "amount": 3.494907,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00055",
+      "source": "L4-04",
+      "target": "L2-01",
+      "amount": 6.067843,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00056",
+      "source": "L4-04",
+      "target": "L2-02",
+      "amount": 6.234893,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00057",
+      "source": "L4-04",
+      "target": "L3-05",
+      "amount": 3.027977,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00058",
+      "source": "L4-04",
+      "target": "L4-02",
+      "amount": 4.19633,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00059",
+      "source": "L4-04",
+      "target": "L4-10",
+      "amount": 3.362795,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00060",
+      "source": "L4-05",
+      "target": "HQ",
+      "amount": 12.17539,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00061",
+      "source": "L4-05",
+      "target": "L3-01",
+      "amount": 6.628089,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00062",
+      "source": "L4-05",
+      "target": "L3-02",
+      "amount": 3.176848,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00063",
+      "source": "L4-06",
+      "target": "L2-01",
+      "amount": 5.864996,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00064",
+      "source": "L4-06",
+      "target": "L3-04",
+      "amount": 4.871586,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00065",
+      "source": "L4-06",
+      "target": "L4-02",
+      "amount": 3.947013,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00066",
+      "source": "L4-06",
+      "target": "L4-03",
+      "amount": 1.405803,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00067",
+      "source": "L4-06",
+      "target": "L4-07",
+      "amount": 2.742203,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00068",
+      "source": "L4-06",
+      "target": "L4-09",
+      "amount": 3.344672,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00069",
+      "source": "L4-07",
+      "target": "HQ",
+      "amount": 9.121048,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00070",
+      "source": "L4-07",
+      "target": "L2-02",
+      "amount": 6.568906,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00071",
+      "source": "L4-07",
+      "target": "L3-01",
+      "amount": 1.464138,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00072",
+      "source": "L4-07",
+      "target": "L3-03",
+      "amount": 2.656556,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00073",
+      "source": "L4-07",
+      "target": "L3-05",
+      "amount": 3.193322,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00074",
+      "source": "L4-08",
+      "target": "L2-01",
+      "amount": 4.071344,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00075",
+      "source": "L4-08",
+      "target": "L2-02",
+      "amount": 2.719685,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00076",
+      "source": "L4-08",
+      "target": "L3-02",
+      "amount": 5.785481,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00077",
+      "source": "L4-08",
+      "target": "L3-03",
+      "amount": 1.760748,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00078",
+      "source": "L4-08",
+      "target": "L4-04",
+      "amount": 3.393452,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00079",
+      "source": "L4-09",
+      "target": "HQ",
+      "amount": 6.166151,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00080",
+      "source": "L4-09",
+      "target": "L2-01",
+      "amount": 5.563567,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00081",
+      "source": "L4-09",
+      "target": "L2-02",
+      "amount": 3.170034,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00082",
+      "source": "L4-09",
+      "target": "L3-05",
+      "amount": 3.50231,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00083",
+      "source": "L4-09",
+      "target": "L4-05",
+      "amount": 2.323123,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00084",
+      "source": "L4-10",
+      "target": "HQ",
+      "amount": 9.504788,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00085",
+      "source": "L4-10",
+      "target": "L2-02",
+      "amount": 6.92021,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00086",
+      "source": "L4-10",
+      "target": "L3-05",
+      "amount": 6.58237,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00087",
+      "source": "L4-10",
+      "target": "L4-01",
+      "amount": 1.918207,
+      "kind": "peer",
+      "priority": 2
+    }
+  ]
+}

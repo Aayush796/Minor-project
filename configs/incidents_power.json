@@ -1,0 +1,4 @@
+[
+  {"id": "power-1", "cause": "power_loss", "kind": "nodes", "target": "L2-01", "time": 1.0},
+  {"id": "maintenance-1", "cause": "maintenance", "kind": "nodes", "target": "L3-01", "time": 3.0, "severity": 0.5, "duration": 2.0}
+]

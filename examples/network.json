@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "generator_config": {
+    "levels": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        5,
+        8
+      ],
+      [
+        9,
+        14
+      ]
+    ],
+    "upstream_min": 1,
+    "upstream_max": 2,
+    "downstream_max": 12,
+    "parent_probability": 0.35,
+    "peer_probability": 0.1,
+    "skip_probability": 0.04,
+    "node_capacity": [
+      [
+        900,
+        1400
+      ],
+      [
+        450,
+        750
+      ],
+      [
+        220,
+        400
+      ],
+      [
+        100,
+        200
+      ]
+    ],
+    "link_capacity": [
+      [
+        180,
+        320
+      ],
+      [
+        100,
+        200
+      ],
+      [
+        50,
+        120
+      ],
+      [
+        35,
+        90
+      ]
+    ]
+  },
+  "units": {
+    "capacity": "synthetic traffic units",
+    "latency": "ms",
+    "time": "hours"
+  },
+  "nodes": [
+    {
+      "id": "HQ",
+      "level": 1,
+      "capacity": 912,
+      "latency": 1.5348,
+      "reliability": 0.96955
+    },
+    {
+      "id": "L2-01",
+      "level": 2,
+      "capacity": 502,
+      "latency": 1.4181,
+      "reliability": 0.9948
+    },
+    {
+      "id": "L2-02",
+      "level": 2,
+      "capacity": 494,
+      "latency": 1.2629,
+      "reliability": 0.96124
+    },
+    {
+      "id": "L3-01",
+      "level": 3,
+      "capacity": 275,
+      "latency": 0.6188,
+      "reliability": 0.98348
+    },
+    {
+      "id": "L3-02",
+      "level": 3,
+      "capacity": 363,
+      "latency": 0.5579,
+      "reliability": 0.98535
+    },
+    {
+      "id": "L3-03",
+      "level": 3,
+      "capacity": 359,
+      "latency": 0.9551,
+      "reliability": 0.97752
+    },
+    {
+      "id": "L3-04",
+      "level": 3,
+      "capacity": 291,
+      "latency": 1.657,
+      "reliability": 0.96025
+    },
+    {
+      "id": "L3-05",
+      "level": 3,
+      "capacity": 260,
+      "latency": 1.4567,
+      "reliability": 0.97327
+    },
+    {
+      "id": "L4-01",
+      "level": 4,
+      "capacity": 127,
+      "latency": 1.923,
+      "reliability": 0.97313
+    },
+    {
+      "id": "L4-02",
+      "level": 4,
+      "capacity": 111,
+      "latency": 0.8839,
+      "reliability": 0.974
+    },
+    {
+      "id": "L4-03",
+      "level": 4,
+      "capacity": 144,
+      "latency": 1.2867,
+      "reliability": 0.99148
+    },
+    {
+      "id": "L4-04",
+      "level": 4,
+      "capacity": 193,
+      "latency": 1.027,
+      "reliability": 0.96487
+    },
+    {
+      "id": "L4-05",
+      "level": 4,
+      "capacity": 148,
+      "latency": 0.3418,
+      "reliability": 0.97143
+    },
+    {
+      "id": "L4-06",
+      "level": 4,
+      "capacity": 180,
+      "latency": 1.3133,
+      "reliability": 0.99361
+    },
+    {
+      "id": "L4-07",
+      "level": 4,
+      "capacity": 173,
+      "latency": 0.5461,
+      "reliability": 0.96271
+    },
+    {
+      "id": "L4-08",
+      "level": 4,
+      "capacity": 184,
+      "latency": 0.6102,
+      "reliability": 0.97129
+    },
+    {
+      "id": "L4-09",
+      "level": 4,
+      "capacity": 110,
+      "latency": 1.7396,
+      "reliability": 0.99379
+    },
+    {
+      "id": "L4-10",
+      "level": 4,
+      "capacity": 148,
+      "latency": 0.7004,
+      "reliability": 0.98479
+    }
+  ],
+  "links": [
+    {
+      "id": "E0001",
+      "source": "HQ",
+      "target": "L2-02",
+      "capacity": 187,
+      "latency": 13.6646,
+      "reliability": 0.97985
+    },
+    {
+      "id": "E0002",
+      "source": "HQ",
+      "target": "L2-01",
+      "capacity": 121,
+      "latency": 11.6145,
+      "reliability": 0.962
+    },
+    {
+      "id": "E0003",
+      "source": "L2-01",
+      "target": "L3-02",
+      "capacity": 118,
+      "latency": 6.7293,
+      "reliability": 0.97864
+    },
+    {
+      "id": "E0004",
+      "source": "L2-01",
+      "target": "L3-05",
+      "capacity": 101,
+      "latency": 8.5159,
+      "reliability": 0.99887
+    },
+    {
+      "id": "E0005",
+      "source": "L2-02",
+      "target": "L3-05",
+      "capacity": 67,
+      "latency": 11.1715,
+      "reliability": 0.95445
+    },
+    {
+      "id": "E0006",
+      "source": "L2-02",
+      "target": "L3-01",
+      "capacity": 56,
+      "latency": 17.4999,
+      "reliability": 0.95749
+    },
+    {
+      "id": "E0007",
+      "source": "L2-01",
+      "target": "L3-03",
+      "capacity": 70,
+      "latency": 16.2574,
+      "reliability": 0.97069
+    },
+    {
+      "id": "E0008",
+      "source": "L2-02",
+      "target": "L3-03",
+      "capacity": 58,
+      "latency": 8.9258,
+      "reliability": 0.9792
+    },
+    {
+      "id": "E0009",
+      "source": "L2-01",
+      "target": "L3-04",
+      "capacity": 109,
+      "latency": 11.5241,
+      "reliability": 0.99758
+    },
+    {
+      "id": "E0010",
+      "source": "L3-01",
+      "target": "L4-02",
+      "capacity": 90,
+      "latency": 9.2187,
+      "reliability": 0.95287
+    },
+    {
+      "id": "E0011",
+      "source": "L3-04",
+      "target": "L4-02",
+      "capacity": 59,
+      "latency": 2.0388,
+      "reliability": 0.96913
+    },
+    {
+      "id": "E0012",
+      "source": "L3-02",
+      "target": "L4-03",
+      "capacity": 85,
+      "latency": 16.1323,
+      "reliability": 0.96398
+    },
+    {
+      "id": "E0013",
+      "source": "L3-04",
+      "target": "L4-03",
+      "capacity": 79,
+      "latency": 19.2317,
+      "reliability": 0.99878
+    },
+    {
+      "id": "E0014",
+      "source": "L3-01",
+      "target": "L4-08",
+      "capacity": 44,
+      "latency": 5.4182,
+      "reliability": 0.96067
+    },
+    {
+      "id": "E0015",
+      "source": "L3-02",
+      "target": "L4-08",
+      "capacity": 38,
+      "latency": 12.4252,
+      "reliability": 0.97657
+    },
+    {
+      "id": "E0016",
+      "source": "L3-03",
+      "target": "L4-01",
+      "capacity": 82,
+      "latency": 7.6449,
+      "reliability": 0.95246
+    },
+    {
+      "id": "E0017",
+      "source": "L3-05",
+      "target": "L4-01",
+      "capacity": 65,
+      "latency": 11.0513,
+      "reliability": 0.99178
+    },
+    {
+      "id": "E0018",
+      "source": "L3-05",
+      "target": "L4-09",
+      "capacity": 45,
+      "latency": 3.0238,
+      "reliability": 0.97488
+    },
+    {
+      "id": "E0019",
+      "source": "L3-05",
+      "target": "L4-10",
+      "capacity": 89,
+      "latency": 5.3448,
+      "reliability": 0.97916
+    },
+    {
+      "id": "E0020",
+      "source": "L3-02",
+      "target": "L4-04",
+      "capacity": 78,
+      "latency": 17.5127,
+      "reliability": 0.96979
+    },
+    {
+      "id": "E0021",
+      "source": "L3-05",
+      "target": "L4-04",
+      "capacity": 71,
+      "latency": 6.4319,
+      "reliability": 0.97913
+    },
+    {
+      "id": "E0022",
+      "source": "L3-03",
+      "target": "L4-06",
+      "capacity": 61,
+      "latency": 13.8327,
+      "reliability": 0.9777
+    },
+    {
+      "id": "E0023",
+      "source": "L3-04",
+      "target": "L4-06",
+      "capacity": 55,
+      "latency": 18.8247,
+      "reliability": 0.96001
+    },
+    {
+      "id": "E0024",
+      "source": "L3-03",
+      "target": "L4-07",
+      "capacity": 80,
+      "latency": 7.6553,
+      "reliability": 0.96302
+    },
+    {
+      "id": "E0025",
+      "source": "L3-05",
+      "target": "L4-07",
+      "capacity": 43,
+      "latency": 14.0904,
+      "reliability": 0.9647
+    },
+    {
+      "id": "E0026",
+      "source": "L3-01",
+      "target": "L4-05",
+      "capacity": 55,
+      "latency": 18.7223,
+      "reliability": 0.99585
+    },
+    {
+      "id": "E0027",
+      "source": "L3-02",
+      "target": "L4-05",
+      "capacity": 35,
+      "latency": 10.2491,
+      "reliability": 0.99892
+    },
+    {
+      "id": "E0028",
+      "source": "L2-01",
+      "target": "L4-09",
+      "capacity": 87,
+      "latency": 11.9828,
+      "reliability": 0.99566
+    },
+    {
+      "id": "E0029",
+      "source": "L3-01",
+      "target": "L3-05",
+      "capacity": 104,
+      "latency": 16.9283,
+      "reliability": 0.95216
+    },
+    {
+      "id": "E0030",
+      "source": "L4-01",
+      "target": "L4-07",
+      "capacity": 58,
+      "latency": 12.4852,
+      "reliability": 0.95726
+    },
+    {
+      "id": "E0031",
+      "source": "L4-04",
+      "target": "L4-06",
+      "capacity": 82,
+      "latency": 18.6408,
+      "reliability": 0.98834
+    },
+    {
+      "id": "E0032",
+      "source": "L4-05",
+      "target": "L4-09",
+      "capacity": 65,
+      "latency": 6.0038,
+      "reliability": 0.99001
+    },
+    {
+      "id": "E0033",
+      "source": "L4-06",
+      "target": "L4-10",
+      "capacity": 47,
+      "latency": 9.1724,
+      "reliability": 0.96365
+    },
+    {
+      "id": "E0034",
+      "source": "L4-07",
+      "target": "L4-08",
+      "capacity": 84,
+      "latency": 7.0242,
+      "reliability": 0.98143
+    }
+  ]
+}

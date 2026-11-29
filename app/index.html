@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="app-token" content="__TOKEN__">
+    <meta name="description"
+        content="Build hierarchical communication networks, route traffic and record cascade experiences.">
+    <title>Network Studio · Graph & Cascade Lab</title>
+    <link rel="stylesheet" href="/app.css">
+</head>
+
+<body>
+    <header class="topbar"><a class="brand" href="/" aria-label="Network Studio home"><span
+                class="brand-mark">N<span>↗</span></span><span>NETWORK <b>STUDIO</b><small>GRAPH & CASCADE
+                    LAB</small></span></a>
+        <div class="project-title"><label for="project-name">PROJECT</label><input id="project-name"
+                value="Two-route cascade demo" aria-label="Project name"></div>
+        <div class="header-actions"><span class="local-label">LOCAL WORKSPACE</span><button id="import">Open
+                JSON</button><button id="export">Save project</button></div>
+    </header>
+    <nav class="steps" aria-label="Project workflow"><button data-stage="build" class="active"><span>01</span> Build
+            network</button><button data-stage="traffic"><span>02</span> Traffic & routing</button><button
+            data-stage="incidents"><span>03</span> Incidents</button><button data-stage="replay"><span>04</span> Replay
+            & save</button><button id="library">Saved experiences <span>↗</span></button></nav>
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <div class="workspace">
+        <aside class="controls">
+            <div id="panel"></div>
+        </aside>
+        <main class="canvas-area">
+            <div class="canvas-top">
+                <div><span class="overline" id="canvas-kicker">NETWORK DESIGN</span>
+                    <h1 id="canvas-title">Build a network. Explore what happens.</h1>
+                </div>
+                <div class="counts"><span id="node-count">4 nodes</span><span id="link-count">4 links</span></div>
+            </div>
+            <div class="canvas-tools">
+                <div class="tool-group" role="group" aria-label="Canvas tools"><button data-tool="select" class="active"
+                        title="Select and move nodes">↖ Select</button><button data-tool="node"
+                        title="Click empty canvas to add a node">＋ Node</button><button data-tool="edge"
+                        title="Click two nodes to connect them">↔ Connect</button></div>
+                <div class="tool-group"><button id="undo" title="Undo last project edit">↶ Undo</button><button
+                        id="redo" title="Redo last project edit">↷ Redo</button><button
+                        id="arrange">Arrange</button><button id="fit">Fit</button></div>
+            </div>
+            <div class="graph-wrap"><svg id="canvas" viewBox="0 0 1000 600" aria-label="Editable network canvas"
+                    tabindex="0">
+                    <defs>
+                        <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                            <circle cx="1" cy="1" r="1" fill="#c9d5de" />
+                        </pattern>
+                    </defs>
+                    <rect x="-10000" y="-10000" width="20000" height="20000" fill="url(#grid)" />
+                    <g id="edges"></g>
+                    <g id="nodes"></g>
+                </svg>
+                <div id="empty-canvas" hidden>
+                    <h2>Your canvas is ready</h2>
+                    <p>Choose <b>＋ Node</b>, then click anywhere to place one.<br>Or generate a network from the left
+                        panel.</p>
+                </div>
+                <div id="canvas-hint">Drag nodes to position them. Scroll to zoom; drag empty space to pan.</div>
+                <div class="zoom-controls"><button id="zoom-out" aria-label="Zoom out">−</button><span
+                        id="zoom-label">100%</span><button id="zoom-in" aria-label="Zoom in">＋</button></div>
+            </div>
+            <div class="canvas-bottom">
+                <div class="legend"><span><i class="normal"></i>Normal</span><span><i
+                            class="warning"></i>80–100%</span><span><i class="overloaded"></i>Overloaded</span><span><i
+                            class="failed"></i>Failed</span></div><span id="state-caption">Design mode · capacities in
+                    traffic units</span>
+            </div>
+            <section class="timeline" id="timeline" hidden>
+                <div class="playback"><button id="previous" aria-label="Previous event">←</button><button
+                        id="play">Play</button><button id="next" aria-label="Next event">→</button><input id="scrubber"
+                        type="range" min="0" max="0" value="0" aria-label="Replay event"><span id="event-position">0 /
+                        0</span></div>
+                <div id="event-summary"></div>
+            </section>
+        </main>
+        <aside class="inspector">
+            <div class="inspector-heading"><span class="overline">INSPECTOR</span><span id="selection-kind">Nothing
+                    selected</span></div>
+            <div id="inspector"></div>
+        </aside>
+    </div>
+    <footer><span>Custom graph engine · Event-delta recording</span><span id="footer-status">Design → Traffic →
+            Incidents → Experience</span></footer>
+    <dialog id="library-dialog">
+        <div class="dialog-heading">
+            <div><span class="overline">EXPERIENCE LIBRARY</span>
+                <h2>Saved graphs & scenarios</h2>
+            </div><button id="close-library" aria-label="Close library">×</button>
+        </div>
+        <p>Open an existing recording, then edit its graph or run a new scenario.</p>
+        <div id="library-list"></div>
+    </dialog><input id="file-input" type="file" accept=".json,application/json" hidden>
+    <script type="module" src="/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,62 @@
+{
+  "levels": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      5,
+      8
+    ],
+    [
+      9,
+      14
+    ]
+  ],
+  "upstream_min": 1,
+  "upstream_max": 2,
+  "downstream_max": 12,
+  "parent_probability": 0.35,
+  "peer_probability": 0.1,
+  "skip_probability": 0.04,
+  "node_capacity": [
+    [
+      900,
+      1400
+    ],
+    [
+      450,
+      750
+    ],
+    [
+      220,
+      400
+    ],
+    [
+      100,
+      200
+    ]
+  ],
+  "link_capacity": [
+    [
+      180,
+      320
+    ],
+    [
+      100,
+      200
+    ],
+    [
+      50,
+      120
+    ],
+    [
+      35,
+      90
+    ]
+  ]
+}

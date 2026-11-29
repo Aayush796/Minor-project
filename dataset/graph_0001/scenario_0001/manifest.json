@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "base_sha256": "48e960da4fe3a44475a64c066f6575c0093721bece2ea8b19bc62777ef5cbbdf",
+  "seed": 44,
+  "horizon": 12.0,
+  "overload_delay": 0.5,
+  "resolved_incidents": [
+    {
+      "id": "power-1",
+      "cause": "power_loss",
+      "kind": "nodes",
+      "target": "L2-01",
+      "time": 1.0,
+      "severity": 0.43384114566452214,
+      "duration": 3.70986,
+      "effect": {
+        "capacity_factor": 0.0,
+        "latency_factor": 1.0,
+        "reliability_factor": 1.0
+      },
+      "recovery_at": 4.70986
+    },
+    {
+      "id": "maintenance-1",
+      "cause": "maintenance",
+      "kind": "nodes",
+      "target": "L3-01",
+      "time": 3.0,
+      "severity": 0.5,
+      "duration": 2.0,
+      "effect": {
+        "capacity_factor": 0.5,
+        "latency_factor": 1.0,
+        "reliability_factor": 1.0
+      },
+      "recovery_at": 5.0
+    }
+  ],
+  "model_version": "0.1.0",
+  "complete": true,
+  "event_count": 22,
+  "final_state_sha256": "4c182aa64c36c08549851cea70e09b9f1fdaeb0c50f635139d3df301d70c6c7c"
+}

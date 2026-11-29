@@ -1,0 +1,4 @@
+[
+  {"id": "link-1", "cause": "link_degradation", "kind": "links", "target": "E0001", "time": 1.0, "severity": 0.6, "duration": 3.0},
+  {"id": "software-1", "cause": "software", "kind": "nodes", "target": "L2-02", "time": 2.0, "severity": 0.4, "duration": 2.0}
+]
