@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "base_sha256": "707610d8d33259e47358504a54ab4f3ba1f743d2b6fa9bc2343cf5daf8cf4ee5",
+  "seed": 205007,
+  "horizon": 12.0,
+  "overload_delay": 0.5,
+  "resolved_incidents": [
+    {
+      "id": "I0001",
+      "cause": "external",
+      "kind": "nodes",
+      "target": "L3-04",
+      "time": 1.0,
+      "severity": 0.6676554049102259,
+      "duration": 4.523372,
+      "effect": {
+        "capacity_factor": 0.0,
+        "latency_factor": 1.0,
+        "reliability_factor": 1.0
+      },
+      "recovery_at": 5.523372
+    }
+  ],
+  "model_version": "0.1.0",
+  "complete": true,
+  "event_count": 8,
+  "final_state_sha256": "761e9f92b462447783ea7a24ef0e19be2f0f8c265c16b622c913706e4b5d741e"
+}

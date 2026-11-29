@@ -1,6 +1,4 @@
-"""Directional demand rates conditioned on hierarchy and upstream ancestry."""
 import random
-
 
 def generate_demands(graph, seed=43, scale=1.0):
     from .graph import positive

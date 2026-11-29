@@ -1,0 +1,9 @@
+{"event_offset":null,"next_offset":0,"reason":"baseline","seq":0,"state_sha256":"761e9f92b462447783ea7a24ef0e19be2f0f8c265c16b622c913706e4b5d741e","time":0}
+{"event_offset":0,"next_offset":236,"reason":"cascade_stabilized","seq":1,"state_sha256":"761e9f92b462447783ea7a24ef0e19be2f0f8c265c16b622c913706e4b5d741e","time":0.0}
+{"event_offset":236,"next_offset":1042,"reason":"incident","seq":2,"state_sha256":"53900a633a34726c1359ea75314ede35735eb75376f2398119e186e74a86dc02","time":1.0}
+{"event_offset":1042,"next_offset":2467,"reason":"rerouting_completed","seq":3,"state_sha256":"3fa2783b338226fb65244445a50ae2f5d1f7dca074317b3d0b04d8d09b7fc6d0","time":1.0}
+{"event_offset":2467,"next_offset":2703,"reason":"cascade_stabilized","seq":4,"state_sha256":"3fa2783b338226fb65244445a50ae2f5d1f7dca074317b3d0b04d8d09b7fc6d0","time":1.0}
+{"event_offset":2703,"next_offset":3382,"reason":"recovery","seq":5,"state_sha256":"fbb8a63c04dbec790272bfea8873689a63a8caf94a3c85b89bf839bbad4ab081","time":6.796553}
+{"event_offset":3382,"next_offset":4895,"reason":"rerouting_completed","seq":6,"state_sha256":"761e9f92b462447783ea7a24ef0e19be2f0f8c265c16b622c913706e4b5d741e","time":6.796553}
+{"event_offset":4895,"next_offset":5136,"reason":"cascade_stabilized","seq":7,"state_sha256":"761e9f92b462447783ea7a24ef0e19be2f0f8c265c16b622c913706e4b5d741e","time":6.796553}
+{"event_offset":5136,"next_offset":5392,"reason":"simulation_end","seq":8,"state_sha256":"761e9f92b462447783ea7a24ef0e19be2f0f8c265c16b622c913706e4b5d741e","time":12.0}

@@ -1,4 +1,3 @@
-"""Event-driven rerouting and continuous-duration overload timers."""
 from copy import deepcopy
 from dataclasses import asdict
 import heapq

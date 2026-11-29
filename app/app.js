@@ -1,6 +1,6 @@
 import { blank, diamond, nextId, validId, connect, layout, deleteComponent, renameComponent, replayState, routingDefaults } from './model.mjs';
 const $ = id => document.getElementById(id), NS = 'http://www.w3.org/2000/svg', clone = x => structuredClone(x);
-let project = diamond(), stage = 'build', tool = 'select', selected = null, connectFrom = null, base = null, result = null, index = 0, undo = [], redo = [], view = [0, 0, 1000, 600], drag = null, playing = null, routeId = '';
+let project = diamond(), stage = 'build', tool = 'select', selected = null, connectFrom = null, base = null, result = null, prediction = null, index = 0, undo = [], redo = [], view = [0, 0, 1000, 600], drag = null, playing = null, routeId = '';
 const token = document.querySelector('meta[name="app-token"]').content;
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const field = (label, id, value, type = 'number', attrs = '') => `<label class="field">${label}<input id="${id}" type="${type}" value="${esc(value)}" ${attrs}></label>`;
@@ -11,7 +11,7 @@ function listen(id, event, fn) { $(id)?.addEventListener(event, fn); }
 async function api(action, data = {}) { document.body.classList.add('busy'); try { const r = await fetch('/api/' + action, { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-App-Token': token }, body: JSON.stringify(data) }); const out = await r.json(); if (!r.ok) throw Error(out.error || 'Unable to finish this action.'); return out; } finally { document.body.classList.remove('busy'); } }
 function guarded(fn) { return async (...args) => { try { await fn(...args); } catch (e) { notice(e.message, true); } }; }
 function remember() { undo.push(clone(project)); if (undo.length > 50) undo.shift(); redo = []; $('undo').disabled = false; $('redo').disabled = true; }
-function invalidate(full = true) { stop(); result = null; index = 0; if (full) base = null; }
+function invalidate(full = true) { stop(); result = null; prediction = null; index = 0; if (full) base = null; }
 function edit(fn, full = true) { const before = clone(project); try { fn(); } catch (e) { project = before; throw e; } undo.push(before); if (undo.length > 50) undo.shift(); redo = []; invalidate(full); render(); }
 function restore(p) { project = p; selected = null; connectFrom = null; routeId = ''; invalidate(); render(); }
 function download(name, value) { const blob = new Blob([typeof value === 'string' ? value : JSON.stringify(value, null, 2)], { type: 'application/json' }); const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000); }
@@ -57,9 +57,98 @@ function renderIncidents() {
     $('panel').querySelectorAll('[data-incident-delete]').forEach(b => b.onclick = () => edit(() => project.incidents.splice(Number(b.dataset.incidentDelete), 1), false)); $('panel').querySelectorAll('[data-incident-edit]').forEach(b => b.onclick = () => { const i = project.incidents[Number(b.dataset.incidentEdit)]; $('incident-cause').value = i.cause === 'equipment' ? 'hardware' : i.cause; $('incident-kind').value = i.kind; updateCause(); for (const k of ['id', 'target', 'time', 'severity']) $('incident-' + k).value = i[k]; $('incident-duration').value = i.duration ?? ''; $('incident-id').focus(); });
     listen('simulate-form', 'submit', guarded(async ev => { ev.preventDefault(); const horizon = Number($('sim-horizon').value), delay = Number($('sim-delay').value), seed = Number($('sim-seed').value); edit(() => { project.horizon = horizon; project.overload_delay = delay; project.seed = seed; }, false); notice('Simulating incidents, rerouting and recording decision events…'); const r = await api('simulate', { project }); base = r.base; result = r; index = 0; stage = 'replay'; render(); notice(`Simulation complete: ${r.events.length} decision events. The experience is temporary until you choose Save experience.`); }));
 }
+async function runAIPrediction() {
+    if (!result?.saved) {
+        notice('Save the experience first so the AI can analyze its recorded scenario.', true);
+        return;
+    }
+
+    notice('Analyzing the recorded network for cascading-failure risk…');
+
+    const r = await api('predict', {
+        graph_id: result.graph_id,
+        scenario_id: result.scenario_id
+    });
+
+    prediction = r;
+    renderPanel();
+
+    notice(
+        `AI prediction complete. ${r.components.length} highest-risk components identified.`
+    );
+}
 function renderReplay() {
-    if (!result) { $('panel').innerHTML = `<span class="section-label">EXPERIENCE REPLAY</span><h2>No recording yet</h2><p>Run a simulation from Incidents, or open one from Saved experiences.</p><button id="return-incidents" class="primary wide">Set up incidents →</button>`; listen('return-incidents', 'click', () => setStage('incidents')); return; } const s = currentState(); $('panel').innerHTML = `<div class="section"><span class="section-label">RECORDED EXPERIENCE</span><h2>Follow each change</h2><p>Only decision events are recorded. Move through the timeline below the graph.</p>${loadSummary(s)}${routePicker()}</div><div class="section"><span class="section-label">EVENT TIMELINE</span><div class="event-list"><button data-event="0" class="${index === 0 ? 'active' : ''}">0 · Loaded baseline</button>${result.events.map((e, i) => `<button data-event="${i + 1}" class="${index === i + 1 ? 'active' : ''}">${e.seq} · ${Number(e.time.toFixed(3))} h<br>${esc(e.kind.replaceAll('_', ' '))}${e.details.target ? ' · ' + esc(e.details.target) : ''}</button>`).join('')}</div></div><div class="section"><button id="save-experience" class="primary wide" ${!result.run_id ? 'disabled' : ''}>${result.saved ? 'Experience saved' : result.run_id ? 'Save experience' : 'Already in library'}</button><p class="help">Shares one base graph across scenarios in your local dataset.</p><div class="stack"><button id="export-experience">Export complete recording</button><button id="export-deltas">Export event deltas</button><button id="export-checkpoints">Export checkpoint index</button></div></div>`;
-    $('panel').querySelectorAll('[data-event]').forEach(b => b.onclick = () => { stop(); seek(Number(b.dataset.event)); }); listen('save-experience', 'click', guarded(async () => { const r = await api('save', { run_id: result.run_id }); result.saved = true; renderPanel(); notice('Saved locally: ' + r.graph_id + ' / ' + r.scenario_id); $('footer-status').textContent = 'Saved to ' + r.path; })); listen('export-experience', 'click', () => download('experience.json', { base: result.base, manifest: result.manifest, events: result.events, checkpoints: result.checkpoints })); listen('export-deltas', 'click', () => download('events.jsonl', result.events.map(e => JSON.stringify(e)).join('\n') + '\n')); listen('export-checkpoints', 'click', () => download('checkpoints.jsonl', result.checkpoints.map(e => JSON.stringify(e)).join('\n') + '\n')); bindRoutePicker();
+    if (!result) { $('panel').innerHTML = `<span class="section-label">EXPERIENCE REPLAY</span><h2>No recording yet</h2><p>Run a simulation from Incidents, or open one from Saved experiences.</p><button id="return-incidents" class="primary wide">Set up incidents →</button>`; listen('return-incidents', 'click', () => setStage('incidents')); return; } const s = currentState(); $('panel').innerHTML = `<div class="section"><span class="section-label">RECORDED EXPERIENCE</span><h2>Follow each change</h2><p>Only decision events are recorded. Move through the timeline below the graph.</p>${loadSummary(s)}${routePicker()}</div>
+    <div class="section">
+    <span class="section-label">AI CASCADE PREDICTION</span>
+    <h2>Failure risk analysis</h2>
+    <p>
+        Predict which network components are most likely to fail
+        after the recorded incident.
+    </p>
+
+    <button id="run-ai-prediction" class="primary wide">
+        ${prediction ? 'Run AI Prediction Again' : 'Run AI Prediction'}
+    </button>
+
+    ${prediction ? `
+        <div class="ai-result">
+            <div class="metric">
+                <small>INCIDENT</small>
+                <strong>${esc(prediction.incident.target)}</strong>
+            </div>
+
+            <div class="ai-prediction-summary">
+                <small>PREDICTION POINT</small>
+                <strong>Event sequence ${prediction.prediction_seq}</strong>
+            </div>
+
+            <h3>Highest-risk components</h3>
+
+            <div class="ai-risk-list">
+                ${prediction.components.map(c => `
+                    <div class="ai-risk-row">
+                        <div class="ai-risk-component">
+                            <b>${esc(c.component_id)}</b>
+                            <small>${esc(c.component_type)}</small>
+                        </div>
+
+                        <div class="ai-risk-load">
+                            ${(c.load_ratio * 100).toFixed(1)}% load
+                        </div>
+
+                        <div class="ai-risk-value">
+                            ${(c.risk * 100).toFixed(1)}%
+                        </div>
+                    </div>
+                `).join('')}
+            </div>
+        </div>
+    ` : `
+        <p class="help">
+            The AI model will analyze the network state immediately after
+            incident rerouting and rank components by predicted failure risk.
+        </p>
+    `}
+</div>
+    <div class="section"><span class="section-label">EVENT TIMELINE</span><div class="event-list"><button data-event="0" class="${index === 0 ? 'active' : ''}">0 · Loaded baseline</button>${result.events.map((e, i) => `<button data-event="${i + 1}" class="${index === i + 1 ? 'active' : ''}">${e.seq} · ${Number(e.time.toFixed(3))} h<br>${esc(e.kind.replaceAll('_', ' '))}${e.details.target ? ' · ' + esc(e.details.target) : ''}</button>`).join('')}</div></div><div class="section"><button id="save-experience" class="primary wide" ${!result.run_id ? 'disabled' : ''}>${result.saved ? 'Experience saved' : result.run_id ? 'Save experience' : 'Already in library'}</button><p class="help">Shares one base graph across scenarios in your local dataset.</p><div class="stack"><button id="export-experience">Export complete recording</button><button id="export-deltas">Export event deltas</button><button id="export-checkpoints">Export checkpoint index</button></div></div>`;
+
+    $('panel').querySelectorAll('[data-event]').forEach(b => b.onclick = () => { stop(); seek(Number(b.dataset.event)); });
+    listen('run-ai-prediction', 'click', guarded(runAIPrediction));
+    listen('save-experience', 'click', guarded(async () => {
+    const r = await api('save', { run_id: result.run_id });
+
+    result.saved = true;
+    result.graph_id = r.graph_id;
+    result.scenario_id = r.scenario_id;
+
+    renderPanel();
+
+    notice('Saved locally: ' + r.graph_id + ' / ' + r.scenario_id);
+    $('footer-status').textContent = 'Saved to ' + r.path;
+}));
+    
+    listen('export-experience', 'click', () => download('experience.json', { base: result.base, manifest: result.manifest, events: result.events, checkpoints: result.checkpoints })); listen('export-deltas', 'click', () => download('events.jsonl', result.events.map(e => JSON.stringify(e)).join('\n') + '\n')); listen('export-checkpoints', 'click', () => download('checkpoints.jsonl', result.checkpoints.map(e => JSON.stringify(e)).join('\n') + '\n')); bindRoutePicker();
 }
 
 async function generateNetwork() { const counts = $('level-counts').value.split(',').map(x => Number(x.trim())); if (counts[0] !== 1 || counts.some(n => !Number.isInteger(n) || n < 1) || counts.length > 8 || counts.reduce((a, b) => a + b, 0) > 80) throw Error('Use 1–8 levels, starting with one HQ, and at most 80 nodes.'); const cfg = { levels: counts.map(n => [n, n]), upstream_min: 1, upstream_max: Number($('upstream-max').value), downstream_max: Number($('downstream-max').value), parent_probability: Number($('parent-probability').value), peer_probability: Number($('peer-probability').value), skip_probability: Number($('skip-probability').value), node_capacity: counts.map((_, i) => [Math.max(100, 900 >> i), Math.max(200, 1400 >> i)]), link_capacity: counts.map((_, i) => [Math.max(35, 180 >> i), Math.max(90, 320 >> i)]) }; const seed = Number($('generator-seed').value); if (!confirm('Replace this graph with a generated network? Save the current project first if needed.')) return; const out = await api('generate', { seed, config: cfg }); remember(); const p = blank(); p.name = 'Generated network · seed ' + seed; p.network = out.network; layout(p); restore(p); notice('Network generated. Select any component to edit its properties.'); }

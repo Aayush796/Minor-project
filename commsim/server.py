@@ -1,4 +1,11 @@
-"""Local-only browser application backed by the original simulator modules."""
+from .generator import generate, DEFAULT
+from .graph import Graph
+from .traffic import generate_demands
+from .routing import RoutingConfig
+from .simulation import baseline, simulate
+from .incidents import resolve
+from .recorder import digest, replay, write_json
+from .ai.predict import predict_scenario
 from copy import deepcopy
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
@@ -95,6 +102,24 @@ class Application:
             replay(folder,'scenario')
             write_json(folder/'project.json',p)
             return self.bundle(folder,'scenario') | {'run_id':run_id}
+        if action == 'predict':
+            graph_id = identifier(data['graph_id'])
+            scenario_id = identifier(data['scenario_id'])
+
+            model_path = self.root / 'dataset' / 'cascade_model.joblib'
+            data_root = self.root / 'dataset'
+
+            if not model_path.exists():
+                raise FileNotFoundError(
+                    f'AI model not found: {model_path}'
+                )
+
+            return predict_scenario(
+                data_root,
+                graph_id,
+                scenario_id,
+                model_path,
+            )
         if action == 'save':
             run_id = identifier(data['run_id'])
             folder = self.runs/run_id
@@ -114,7 +139,6 @@ class Application:
             destination=target/scenario_id
             if not destination.exists():
                 shutil.copytree(folder/'scenario',destination)
-                # The project export holds editor coordinates without duplicating the graph.
                 editor=json.loads((folder/'project.json').read_text())
                 write_json(destination/'editor.json',{'positions':editor.get('positions',{}),'name':editor.get('name','Untitled network')})
             replay(target,scenario_id)

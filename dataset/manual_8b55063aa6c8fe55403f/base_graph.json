@@ -1,0 +1,197 @@
+{
+  "schema_version": 1,
+  "network": {
+    "schema_version": 1,
+    "units": {
+      "capacity": "synthetic traffic units",
+      "latency": "ms",
+      "time": "hours"
+    },
+    "nodes": [
+      {
+        "id": "HQ",
+        "level": 1,
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99
+      },
+      {
+        "id": "A",
+        "level": 2,
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99
+      },
+      {
+        "id": "B",
+        "level": 2,
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99
+      },
+      {
+        "id": "T",
+        "level": 3,
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99
+      }
+    ],
+    "links": [
+      {
+        "id": "HA",
+        "source": "HQ",
+        "target": "A",
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99
+      },
+      {
+        "id": "AT",
+        "source": "A",
+        "target": "T",
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99
+      },
+      {
+        "id": "HB",
+        "source": "HQ",
+        "target": "B",
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99
+      },
+      {
+        "id": "BT",
+        "source": "B",
+        "target": "T",
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99
+      }
+    ]
+  },
+  "demands": [
+    {
+      "id": "D1",
+      "source": "HQ",
+      "target": "T",
+      "amount": 12,
+      "priority": 0,
+      "kind": "manual"
+    }
+  ],
+  "routing_config": {
+    "headroom": 1.25,
+    "max_paths": 4,
+    "split_chunks": 8,
+    "latency_weight": 1,
+    "congestion_weight": 3,
+    "reliability_weight": 4,
+    "hop_weight": 0.3,
+    "capacity_weight": 0.5
+  },
+  "baseline": {
+    "nodes": {
+      "HQ": {
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 12.0,
+        "status": "active",
+        "effects": {}
+      },
+      "A": {
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 6.0,
+        "status": "active",
+        "effects": {}
+      },
+      "B": {
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 6.0,
+        "status": "active",
+        "effects": {}
+      },
+      "T": {
+        "capacity": 100,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 12.0,
+        "status": "active",
+        "effects": {}
+      }
+    },
+    "links": {
+      "HA": {
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 6.0,
+        "status": "active",
+        "effects": {}
+      },
+      "AT": {
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 6.0,
+        "status": "active",
+        "effects": {}
+      },
+      "HB": {
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 6.0,
+        "status": "active",
+        "effects": {}
+      },
+      "BT": {
+        "capacity": 10,
+        "latency": 1,
+        "reliability": 0.99,
+        "load": 6.0,
+        "status": "active",
+        "effects": {}
+      }
+    },
+    "routes": {
+      "D1": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "A",
+              "T"
+            ],
+            "links": [
+              "HA",
+              "AT"
+            ],
+            "amount": 6.0
+          },
+          {
+            "nodes": [
+              "HQ",
+              "B",
+              "T"
+            ],
+            "links": [
+              "HB",
+              "BT"
+            ],
+            "amount": 6.0
+          }
+        ],
+        "dropped": 0.0
+      }
+    },
+    "overload": {}
+  }
+}

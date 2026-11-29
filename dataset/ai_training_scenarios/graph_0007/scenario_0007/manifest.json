@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "base_sha256": "1951d32d925437af2a9583dc44e621231af0ae1fb2b09c7298585e58d9effdb3",
+  "seed": 605008,
+  "horizon": 12.0,
+  "overload_delay": 0.5,
+  "resolved_incidents": [
+    {
+      "id": "I0001",
+      "cause": "link_degradation",
+      "kind": "links",
+      "target": "E0007",
+      "time": 1.0,
+      "severity": 0.6938000602700644,
+      "duration": 4.422518,
+      "effect": {
+        "capacity_factor": 0.30619993972993564,
+        "latency_factor": 2.387600120540129,
+        "reliability_factor": 0.7918599819189807
+      },
+      "recovery_at": 5.422518
+    }
+  ],
+  "model_version": "0.1.0",
+  "complete": true,
+  "event_count": 26,
+  "final_state_sha256": "7d5741062de2cd2198eaa4195bdbfc86108b4df3758b095106c6b22cfa0b0367"
+}

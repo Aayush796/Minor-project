@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "base_sha256": "8f5f4f8fdf32d482018e1350b6d7be95d999d87c1f385071e14c0f871a1eee0d",
+  "seed": 702,
+  "horizon": 12.0,
+  "overload_delay": 0.5,
+  "resolved_incidents": [
+    {
+      "id": "I0001",
+      "cause": "power_loss",
+      "kind": "nodes",
+      "target": "L2-01",
+      "time": 1.0,
+      "severity": 0.5944147675486201,
+      "duration": 4.964841,
+      "effect": {
+        "capacity_factor": 0.0,
+        "latency_factor": 1.0,
+        "reliability_factor": 1.0
+      },
+      "recovery_at": 5.964841
+    }
+  ],
+  "model_version": "0.1.0",
+  "complete": true,
+  "event_count": 34,
+  "final_state_sha256": "5ee28f5b82d803ce3c8065ceeed226caa94fb8f5b63bf3febfaf60ffb6ebac22"
+}

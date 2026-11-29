@@ -1,0 +1,4901 @@
+{
+  "schema_version": 1,
+  "network": {
+    "schema_version": 1,
+    "seed": 100100,
+    "generator_config": {
+      "levels": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        [
+          5,
+          8
+        ],
+        [
+          9,
+          14
+        ]
+      ],
+      "upstream_min": 1,
+      "upstream_max": 2,
+      "downstream_max": 12,
+      "parent_probability": 0.35,
+      "peer_probability": 0.1,
+      "skip_probability": 0.04,
+      "node_capacity": [
+        [
+          900,
+          1400
+        ],
+        [
+          450,
+          750
+        ],
+        [
+          220,
+          400
+        ],
+        [
+          100,
+          200
+        ]
+      ],
+      "link_capacity": [
+        [
+          180,
+          320
+        ],
+        [
+          100,
+          200
+        ],
+        [
+          50,
+          120
+        ],
+        [
+          35,
+          90
+        ]
+      ]
+    },
+    "units": {
+      "capacity": "synthetic traffic units",
+      "latency": "ms",
+      "time": "hours"
+    },
+    "nodes": [
+      {
+        "id": "HQ",
+        "level": 1,
+        "capacity": 1126,
+        "latency": 1.7482,
+        "reliability": 0.97625
+      },
+      {
+        "id": "L2-01",
+        "level": 2,
+        "capacity": 697,
+        "latency": 0.9272,
+        "reliability": 0.96054
+      },
+      {
+        "id": "L2-02",
+        "level": 2,
+        "capacity": 707,
+        "latency": 0.9532,
+        "reliability": 0.98366
+      },
+      {
+        "id": "L2-03",
+        "level": 2,
+        "capacity": 667,
+        "latency": 1.9789,
+        "reliability": 0.98613
+      },
+      {
+        "id": "L2-04",
+        "level": 2,
+        "capacity": 683,
+        "latency": 0.3492,
+        "reliability": 0.99299
+      },
+      {
+        "id": "L3-01",
+        "level": 3,
+        "capacity": 396,
+        "latency": 1.7457,
+        "reliability": 0.97502
+      },
+      {
+        "id": "L3-02",
+        "level": 3,
+        "capacity": 367,
+        "latency": 0.4903,
+        "reliability": 0.99109
+      },
+      {
+        "id": "L3-03",
+        "level": 3,
+        "capacity": 332,
+        "latency": 1.372,
+        "reliability": 0.96446
+      },
+      {
+        "id": "L3-04",
+        "level": 3,
+        "capacity": 363,
+        "latency": 0.7902,
+        "reliability": 0.98455
+      },
+      {
+        "id": "L3-05",
+        "level": 3,
+        "capacity": 238,
+        "latency": 0.3488,
+        "reliability": 0.98514
+      },
+      {
+        "id": "L4-01",
+        "level": 4,
+        "capacity": 107,
+        "latency": 0.2021,
+        "reliability": 0.97528
+      },
+      {
+        "id": "L4-02",
+        "level": 4,
+        "capacity": 152,
+        "latency": 1.504,
+        "reliability": 0.97436
+      },
+      {
+        "id": "L4-03",
+        "level": 4,
+        "capacity": 137,
+        "latency": 1.4033,
+        "reliability": 0.96036
+      },
+      {
+        "id": "L4-04",
+        "level": 4,
+        "capacity": 150,
+        "latency": 1.8276,
+        "reliability": 0.99627
+      },
+      {
+        "id": "L4-05",
+        "level": 4,
+        "capacity": 118,
+        "latency": 1.8095,
+        "reliability": 0.96383
+      },
+      {
+        "id": "L4-06",
+        "level": 4,
+        "capacity": 197,
+        "latency": 0.9227,
+        "reliability": 0.98467
+      },
+      {
+        "id": "L4-07",
+        "level": 4,
+        "capacity": 158,
+        "latency": 0.5373,
+        "reliability": 0.98606
+      },
+      {
+        "id": "L4-08",
+        "level": 4,
+        "capacity": 122,
+        "latency": 1.8614,
+        "reliability": 0.96075
+      },
+      {
+        "id": "L4-09",
+        "level": 4,
+        "capacity": 174,
+        "latency": 1.9834,
+        "reliability": 0.99796
+      },
+      {
+        "id": "L4-10",
+        "level": 4,
+        "capacity": 146,
+        "latency": 0.5015,
+        "reliability": 0.98171
+      },
+      {
+        "id": "L4-11",
+        "level": 4,
+        "capacity": 192,
+        "latency": 0.5726,
+        "reliability": 0.98224
+      },
+      {
+        "id": "L4-12",
+        "level": 4,
+        "capacity": 146,
+        "latency": 0.6095,
+        "reliability": 0.97713
+      },
+      {
+        "id": "L4-13",
+        "level": 4,
+        "capacity": 148,
+        "latency": 1.8749,
+        "reliability": 0.96862
+      }
+    ],
+    "links": [
+      {
+        "id": "E0001",
+        "source": "HQ",
+        "target": "L2-02",
+        "capacity": 134,
+        "latency": 2.5796,
+        "reliability": 0.98656
+      },
+      {
+        "id": "E0002",
+        "source": "HQ",
+        "target": "L2-03",
+        "capacity": 194,
+        "latency": 10.6321,
+        "reliability": 0.96328
+      },
+      {
+        "id": "E0003",
+        "source": "HQ",
+        "target": "L2-04",
+        "capacity": 189,
+        "latency": 4.6562,
+        "reliability": 0.95348
+      },
+      {
+        "id": "E0004",
+        "source": "HQ",
+        "target": "L2-01",
+        "capacity": 178,
+        "latency": 2.8558,
+        "reliability": 0.95442
+      },
+      {
+        "id": "E0005",
+        "source": "L2-02",
+        "target": "L3-03",
+        "capacity": 68,
+        "latency": 14.6492,
+        "reliability": 0.97336
+      },
+      {
+        "id": "E0006",
+        "source": "L2-03",
+        "target": "L3-03",
+        "capacity": 116,
+        "latency": 12.2051,
+        "reliability": 0.99573
+      },
+      {
+        "id": "E0007",
+        "source": "L2-04",
+        "target": "L3-01",
+        "capacity": 53,
+        "latency": 4.7866,
+        "reliability": 0.99593
+      },
+      {
+        "id": "E0008",
+        "source": "L2-01",
+        "target": "L3-05",
+        "capacity": 99,
+        "latency": 17.9328,
+        "reliability": 0.95444
+      },
+      {
+        "id": "E0009",
+        "source": "L2-04",
+        "target": "L3-05",
+        "capacity": 85,
+        "latency": 4.9124,
+        "reliability": 0.96535
+      },
+      {
+        "id": "E0010",
+        "source": "L2-03",
+        "target": "L3-04",
+        "capacity": 75,
+        "latency": 18.9824,
+        "reliability": 0.95131
+      },
+      {
+        "id": "E0011",
+        "source": "L2-04",
+        "target": "L3-02",
+        "capacity": 94,
+        "latency": 6.0871,
+        "reliability": 0.98103
+      },
+      {
+        "id": "E0012",
+        "source": "L3-02",
+        "target": "L4-10",
+        "capacity": 63,
+        "latency": 7.2725,
+        "reliability": 0.97159
+      },
+      {
+        "id": "E0013",
+        "source": "L3-01",
+        "target": "L4-11",
+        "capacity": 85,
+        "latency": 12.5754,
+        "reliability": 0.96197
+      },
+      {
+        "id": "E0014",
+        "source": "L3-05",
+        "target": "L4-05",
+        "capacity": 41,
+        "latency": 18.0071,
+        "reliability": 0.99404
+      },
+      {
+        "id": "E0015",
+        "source": "L3-02",
+        "target": "L4-04",
+        "capacity": 78,
+        "latency": 13.2363,
+        "reliability": 0.96187
+      },
+      {
+        "id": "E0016",
+        "source": "L3-04",
+        "target": "L4-04",
+        "capacity": 56,
+        "latency": 3.4027,
+        "reliability": 0.97737
+      },
+      {
+        "id": "E0017",
+        "source": "L3-03",
+        "target": "L4-07",
+        "capacity": 44,
+        "latency": 11.7235,
+        "reliability": 0.99172
+      },
+      {
+        "id": "E0018",
+        "source": "L3-05",
+        "target": "L4-08",
+        "capacity": 70,
+        "latency": 3.8069,
+        "reliability": 0.99539
+      },
+      {
+        "id": "E0019",
+        "source": "L3-03",
+        "target": "L4-02",
+        "capacity": 74,
+        "latency": 6.6447,
+        "reliability": 0.97988
+      },
+      {
+        "id": "E0020",
+        "source": "L3-04",
+        "target": "L4-02",
+        "capacity": 85,
+        "latency": 3.4607,
+        "reliability": 0.97089
+      },
+      {
+        "id": "E0021",
+        "source": "L3-04",
+        "target": "L4-12",
+        "capacity": 42,
+        "latency": 13.8198,
+        "reliability": 0.99436
+      },
+      {
+        "id": "E0022",
+        "source": "L3-01",
+        "target": "L4-03",
+        "capacity": 71,
+        "latency": 3.9698,
+        "reliability": 0.96744
+      },
+      {
+        "id": "E0023",
+        "source": "L3-04",
+        "target": "L4-03",
+        "capacity": 51,
+        "latency": 11.0568,
+        "reliability": 0.959
+      },
+      {
+        "id": "E0024",
+        "source": "L3-01",
+        "target": "L4-06",
+        "capacity": 90,
+        "latency": 15.6891,
+        "reliability": 0.99799
+      },
+      {
+        "id": "E0025",
+        "source": "L3-02",
+        "target": "L4-06",
+        "capacity": 52,
+        "latency": 19.4513,
+        "reliability": 0.96329
+      },
+      {
+        "id": "E0026",
+        "source": "L3-05",
+        "target": "L4-09",
+        "capacity": 58,
+        "latency": 15.221,
+        "reliability": 0.96182
+      },
+      {
+        "id": "E0027",
+        "source": "L3-03",
+        "target": "L4-13",
+        "capacity": 80,
+        "latency": 13.5279,
+        "reliability": 0.96902
+      },
+      {
+        "id": "E0028",
+        "source": "L3-02",
+        "target": "L4-01",
+        "capacity": 78,
+        "latency": 18.9232,
+        "reliability": 0.97813
+      },
+      {
+        "id": "E0029",
+        "source": "L2-01",
+        "target": "L4-09",
+        "capacity": 89,
+        "latency": 13.7076,
+        "reliability": 0.9698
+      },
+      {
+        "id": "E0030",
+        "source": "L2-01",
+        "target": "L4-11",
+        "capacity": 69,
+        "latency": 2.9856,
+        "reliability": 0.98139
+      },
+      {
+        "id": "E0031",
+        "source": "L2-02",
+        "target": "L4-01",
+        "capacity": 60,
+        "latency": 4.0481,
+        "reliability": 0.98703
+      },
+      {
+        "id": "E0032",
+        "source": "L3-02",
+        "target": "L3-04",
+        "capacity": 114,
+        "latency": 18.2985,
+        "reliability": 0.96517
+      },
+      {
+        "id": "E0033",
+        "source": "L4-01",
+        "target": "L4-09",
+        "capacity": 57,
+        "latency": 4.4397,
+        "reliability": 0.95793
+      },
+      {
+        "id": "E0034",
+        "source": "L4-01",
+        "target": "L4-10",
+        "capacity": 43,
+        "latency": 11.1163,
+        "reliability": 0.95781
+      },
+      {
+        "id": "E0035",
+        "source": "L4-02",
+        "target": "L4-04",
+        "capacity": 77,
+        "latency": 7.2722,
+        "reliability": 0.96506
+      },
+      {
+        "id": "E0036",
+        "source": "L4-03",
+        "target": "L4-05",
+        "capacity": 64,
+        "latency": 14.9156,
+        "reliability": 0.98681
+      },
+      {
+        "id": "E0037",
+        "source": "L4-04",
+        "target": "L4-09",
+        "capacity": 69,
+        "latency": 13.7898,
+        "reliability": 0.96691
+      },
+      {
+        "id": "E0038",
+        "source": "L4-04",
+        "target": "L4-10",
+        "capacity": 44,
+        "latency": 13.9178,
+        "reliability": 0.96349
+      },
+      {
+        "id": "E0039",
+        "source": "L4-04",
+        "target": "L4-13",
+        "capacity": 65,
+        "latency": 15.3106,
+        "reliability": 0.97079
+      },
+      {
+        "id": "E0040",
+        "source": "L4-07",
+        "target": "L4-11",
+        "capacity": 38,
+        "latency": 10.3857,
+        "reliability": 0.96176
+      },
+      {
+        "id": "E0041",
+        "source": "L4-08",
+        "target": "L4-11",
+        "capacity": 68,
+        "latency": 7.4545,
+        "reliability": 0.98703
+      },
+      {
+        "id": "E0042",
+        "source": "L4-10",
+        "target": "L4-12",
+        "capacity": 81,
+        "latency": 5.3431,
+        "reliability": 0.95356
+      },
+      {
+        "id": "E0043",
+        "source": "L4-11",
+        "target": "L4-13",
+        "capacity": 42,
+        "latency": 7.8692,
+        "reliability": 0.99138
+      }
+    ]
+  },
+  "demands": [
+    {
+      "id": "D00001",
+      "source": "HQ",
+      "target": "L2-02",
+      "amount": 6.156643,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00002",
+      "source": "HQ",
+      "target": "L2-03",
+      "amount": 11.497912,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00003",
+      "source": "HQ",
+      "target": "L3-01",
+      "amount": 12.495986,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00004",
+      "source": "HQ",
+      "target": "L3-02",
+      "amount": 10.098877,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00005",
+      "source": "HQ",
+      "target": "L3-03",
+      "amount": 7.41804,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00006",
+      "source": "HQ",
+      "target": "L3-05",
+      "amount": 6.667535,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00007",
+      "source": "HQ",
+      "target": "L4-01",
+      "amount": 11.130057,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00008",
+      "source": "HQ",
+      "target": "L4-02",
+      "amount": 6.466363,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00009",
+      "source": "HQ",
+      "target": "L4-03",
+      "amount": 9.770777,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00010",
+      "source": "HQ",
+      "target": "L4-04",
+      "amount": 12.499474,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00011",
+      "source": "HQ",
+      "target": "L4-07",
+      "amount": 8.873201,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00012",
+      "source": "HQ",
+      "target": "L4-08",
+      "amount": 10.397008,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00013",
+      "source": "HQ",
+      "target": "L4-11",
+      "amount": 7.577822,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00014",
+      "source": "HQ",
+      "target": "L4-12",
+      "amount": 10.266391,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00015",
+      "source": "L2-01",
+      "target": "HQ",
+      "amount": 9.777149,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00016",
+      "source": "L2-01",
+      "target": "L3-05",
+      "amount": 6.642052,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00017",
+      "source": "L2-01",
+      "target": "L4-05",
+      "amount": 6.112274,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00018",
+      "source": "L2-01",
+      "target": "L4-08",
+      "amount": 4.502956,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00019",
+      "source": "L2-02",
+      "target": "HQ",
+      "amount": 6.326447,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00020",
+      "source": "L2-02",
+      "target": "L3-03",
+      "amount": 4.727426,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00021",
+      "source": "L2-02",
+      "target": "L4-02",
+      "amount": 7.377492,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00022",
+      "source": "L2-02",
+      "target": "L4-06",
+      "amount": 2.571155,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00023",
+      "source": "L2-02",
+      "target": "L4-07",
+      "amount": 3.462271,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00024",
+      "source": "L2-03",
+      "target": "HQ",
+      "amount": 12.150874,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00025",
+      "source": "L2-03",
+      "target": "L2-02",
+      "amount": 4.032766,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00026",
+      "source": "L2-03",
+      "target": "L4-03",
+      "amount": 5.085533,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00027",
+      "source": "L2-03",
+      "target": "L4-10",
+      "amount": 1.580342,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00028",
+      "source": "L2-03",
+      "target": "L4-12",
+      "amount": 7.049619,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00029",
+      "source": "L2-03",
+      "target": "L4-13",
+      "amount": 7.681307,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00030",
+      "source": "L2-04",
+      "target": "HQ",
+      "amount": 10.457777,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00031",
+      "source": "L2-04",
+      "target": "L3-01",
+      "amount": 4.609349,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00032",
+      "source": "L2-04",
+      "target": "L3-02",
+      "amount": 7.526758,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00033",
+      "source": "L2-04",
+      "target": "L4-06",
+      "amount": 7.292459,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00034",
+      "source": "L2-04",
+      "target": "L4-08",
+      "amount": 3.030969,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00035",
+      "source": "L2-04",
+      "target": "L4-10",
+      "amount": 3.121774,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00036",
+      "source": "L2-04",
+      "target": "L4-11",
+      "amount": 5.353703,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00037",
+      "source": "L2-04",
+      "target": "L4-13",
+      "amount": 2.354094,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00038",
+      "source": "L3-01",
+      "target": "HQ",
+      "amount": 12.607963,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00039",
+      "source": "L3-01",
+      "target": "L2-04",
+      "amount": 2.939362,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00040",
+      "source": "L3-01",
+      "target": "L3-02",
+      "amount": 1.842561,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00041",
+      "source": "L3-01",
+      "target": "L4-10",
+      "amount": 3.039162,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00042",
+      "source": "L3-01",
+      "target": "L4-11",
+      "amount": 7.342839,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00043",
+      "source": "L3-02",
+      "target": "HQ",
+      "amount": 8.898733,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00044",
+      "source": "L3-02",
+      "target": "L2-04",
+      "amount": 4.033386,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00045",
+      "source": "L3-02",
+      "target": "L4-01",
+      "amount": 6.41855,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00046",
+      "source": "L3-02",
+      "target": "L4-04",
+      "amount": 4.500252,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00047",
+      "source": "L3-02",
+      "target": "L4-10",
+      "amount": 6.23934,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00048",
+      "source": "L3-03",
+      "target": "L2-03",
+      "amount": 5.006599,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00049",
+      "source": "L3-03",
+      "target": "L4-03",
+      "amount": 1.217755,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00050",
+      "source": "L3-04",
+      "target": "L2-03",
+      "amount": 6.934961,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00051",
+      "source": "L3-04",
+      "target": "L3-01",
+      "amount": 4.446574,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00052",
+      "source": "L3-04",
+      "target": "L4-02",
+      "amount": 7.6978,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00053",
+      "source": "L3-04",
+      "target": "L4-03",
+      "amount": 6.310843,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00054",
+      "source": "L3-04",
+      "target": "L4-08",
+      "amount": 2.111652,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00055",
+      "source": "L3-04",
+      "target": "L4-09",
+      "amount": 2.117858,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00056",
+      "source": "L3-04",
+      "target": "L4-10",
+      "amount": 2.06999,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00057",
+      "source": "L3-05",
+      "target": "HQ",
+      "amount": 11.524888,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00058",
+      "source": "L3-05",
+      "target": "L2-04",
+      "amount": 5.563346,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00059",
+      "source": "L3-05",
+      "target": "L3-03",
+      "amount": 4.290951,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00060",
+      "source": "L3-05",
+      "target": "L4-07",
+      "amount": 0.837388,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00061",
+      "source": "L3-05",
+      "target": "L4-10",
+      "amount": 0.976809,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00062",
+      "source": "L4-01",
+      "target": "HQ",
+      "amount": 12.443835,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00063",
+      "source": "L4-01",
+      "target": "L3-02",
+      "amount": 4.107672,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00064",
+      "source": "L4-01",
+      "target": "L3-04",
+      "amount": 2.375308,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00065",
+      "source": "L4-01",
+      "target": "L4-04",
+      "amount": 3.7516,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00066",
+      "source": "L4-01",
+      "target": "L4-12",
+      "amount": 1.936321,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00067",
+      "source": "L4-02",
+      "target": "HQ",
+      "amount": 9.532133,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00068",
+      "source": "L4-02",
+      "target": "L2-02",
+      "amount": 7.064885,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00069",
+      "source": "L4-02",
+      "target": "L2-03",
+      "amount": 3.974663,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00070",
+      "source": "L4-02",
+      "target": "L3-04",
+      "amount": 5.544739,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00071",
+      "source": "L4-02",
+      "target": "L4-04",
+      "amount": 3.233725,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00072",
+      "source": "L4-02",
+      "target": "L4-05",
+      "amount": 3.533542,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00073",
+      "source": "L4-02",
+      "target": "L4-11",
+      "amount": 2.579274,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00074",
+      "source": "L4-03",
+      "target": "HQ",
+      "amount": 12.70503,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00075",
+      "source": "L4-03",
+      "target": "L3-01",
+      "amount": 2.85102,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00076",
+      "source": "L4-03",
+      "target": "L3-04",
+      "amount": 6.535026,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00077",
+      "source": "L4-03",
+      "target": "L4-01",
+      "amount": 2.713404,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00078",
+      "source": "L4-03",
+      "target": "L4-04",
+      "amount": 2.893963,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00079",
+      "source": "L4-03",
+      "target": "L4-05",
+      "amount": 3.268322,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00080",
+      "source": "L4-03",
+      "target": "L4-07",
+      "amount": 2.043969,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00081",
+      "source": "L4-03",
+      "target": "L4-11",
+      "amount": 3.265217,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00082",
+      "source": "L4-04",
+      "target": "HQ",
+      "amount": 10.088695,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00083",
+      "source": "L4-04",
+      "target": "L2-03",
+      "amount": 4.123452,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00084",
+      "source": "L4-04",
+      "target": "L3-04",
+      "amount": 6.150282,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00085",
+      "source": "L4-04",
+      "target": "L4-01",
+      "amount": 2.497025,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00086",
+      "source": "L4-04",
+      "target": "L4-08",
+      "amount": 1.537316,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00087",
+      "source": "L4-04",
+      "target": "L4-09",
+      "amount": 4.163406,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00088",
+      "source": "L4-04",
+      "target": "L4-10",
+      "amount": 3.143877,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00089",
+      "source": "L4-05",
+      "target": "HQ",
+      "amount": 8.847908,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00090",
+      "source": "L4-05",
+      "target": "L2-04",
+      "amount": 3.000476,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00091",
+      "source": "L4-05",
+      "target": "L3-05",
+      "amount": 4.921647,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00092",
+      "source": "L4-05",
+      "target": "L4-07",
+      "amount": 2.566368,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00093",
+      "source": "L4-05",
+      "target": "L4-11",
+      "amount": 3.373681,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00094",
+      "source": "L4-06",
+      "target": "L2-04",
+      "amount": 5.239705,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00095",
+      "source": "L4-06",
+      "target": "L3-01",
+      "amount": 3.786735,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00096",
+      "source": "L4-06",
+      "target": "L3-02",
+      "amount": 4.403328,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00097",
+      "source": "L4-06",
+      "target": "L3-04",
+      "amount": 3.17636,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00098",
+      "source": "L4-06",
+      "target": "L4-05",
+      "amount": 2.403766,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00099",
+      "source": "L4-06",
+      "target": "L4-11",
+      "amount": 1.82289,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00100",
+      "source": "L4-07",
+      "target": "HQ",
+      "amount": 11.661543,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00101",
+      "source": "L4-07",
+      "target": "L2-02",
+      "amount": 4.575876,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00102",
+      "source": "L4-07",
+      "target": "L3-03",
+      "amount": 4.687514,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00103",
+      "source": "L4-07",
+      "target": "L4-01",
+      "amount": 1.402049,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00104",
+      "source": "L4-07",
+      "target": "L4-02",
+      "amount": 2.315409,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00105",
+      "source": "L4-08",
+      "target": "HQ",
+      "amount": 8.513843,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00106",
+      "source": "L4-08",
+      "target": "L2-01",
+      "amount": 4.51754,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00107",
+      "source": "L4-08",
+      "target": "L2-04",
+      "amount": 5.867871,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00108",
+      "source": "L4-08",
+      "target": "L4-02",
+      "amount": 2.10287,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00109",
+      "source": "L4-08",
+      "target": "L4-03",
+      "amount": 2.443115,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00110",
+      "source": "L4-08",
+      "target": "L4-07",
+      "amount": 3.029811,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00111",
+      "source": "L4-08",
+      "target": "L4-11",
+      "amount": 4.063684,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00112",
+      "source": "L4-08",
+      "target": "L4-12",
+      "amount": 3.159738,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00113",
+      "source": "L4-09",
+      "target": "HQ",
+      "amount": 12.58874,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00114",
+      "source": "L4-09",
+      "target": "L3-05",
+      "amount": 4.906128,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00115",
+      "source": "L4-09",
+      "target": "L4-05",
+      "amount": 4.472372,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00116",
+      "source": "L4-09",
+      "target": "L4-11",
+      "amount": 2.850517,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00117",
+      "source": "L4-10",
+      "target": "HQ",
+      "amount": 6.900571,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00118",
+      "source": "L4-10",
+      "target": "L4-01",
+      "amount": 1.987793,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00119",
+      "source": "L4-10",
+      "target": "L4-04",
+      "amount": 1.607349,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00120",
+      "source": "L4-10",
+      "target": "L4-06",
+      "amount": 2.129875,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00121",
+      "source": "L4-10",
+      "target": "L4-11",
+      "amount": 1.572477,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00122",
+      "source": "L4-10",
+      "target": "L4-13",
+      "amount": 2.565368,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00123",
+      "source": "L4-11",
+      "target": "L2-01",
+      "amount": 6.489667,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00124",
+      "source": "L4-11",
+      "target": "L4-08",
+      "amount": 4.475335,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00125",
+      "source": "L4-12",
+      "target": "HQ",
+      "amount": 11.924026,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00126",
+      "source": "L4-12",
+      "target": "L2-03",
+      "amount": 5.666961,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00127",
+      "source": "L4-12",
+      "target": "L3-03",
+      "amount": 0.927786,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00128",
+      "source": "L4-12",
+      "target": "L4-01",
+      "amount": 4.378509,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00129",
+      "source": "L4-12",
+      "target": "L4-02",
+      "amount": 1.773329,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00130",
+      "source": "L4-12",
+      "target": "L4-07",
+      "amount": 1.577446,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00131",
+      "source": "L4-12",
+      "target": "L4-11",
+      "amount": 2.620106,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00132",
+      "source": "L4-13",
+      "target": "HQ",
+      "amount": 11.422472,
+      "kind": "hq",
+      "priority": 0
+    },
+    {
+      "id": "D00133",
+      "source": "L4-13",
+      "target": "L2-01",
+      "amount": 1.321097,
+      "kind": "unrelated",
+      "priority": 3
+    },
+    {
+      "id": "D00134",
+      "source": "L4-13",
+      "target": "L3-03",
+      "amount": 5.387194,
+      "kind": "hierarchy",
+      "priority": 1
+    },
+    {
+      "id": "D00135",
+      "source": "L4-13",
+      "target": "L4-03",
+      "amount": 3.43656,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00136",
+      "source": "L4-13",
+      "target": "L4-05",
+      "amount": 3.43852,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00137",
+      "source": "L4-13",
+      "target": "L4-08",
+      "amount": 1.49004,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00138",
+      "source": "L4-13",
+      "target": "L4-10",
+      "amount": 2.134858,
+      "kind": "peer",
+      "priority": 2
+    },
+    {
+      "id": "D00139",
+      "source": "L4-13",
+      "target": "L4-11",
+      "amount": 3.481552,
+      "kind": "peer",
+      "priority": 2
+    }
+  ],
+  "routing_config": {
+    "headroom": 1.25,
+    "max_paths": 4,
+    "split_chunks": 8,
+    "latency_weight": 1.0,
+    "congestion_weight": 3.0,
+    "reliability_weight": 4.0,
+    "hop_weight": 0.3,
+    "capacity_weight": 0.5
+  },
+  "baseline": {
+    "nodes": {
+      "HQ": {
+        "capacity": 1126,
+        "latency": 1.7482,
+        "reliability": 0.97625,
+        "load": 326.9396922500004,
+        "status": "active",
+        "effects": {}
+      },
+      "L2-01": {
+        "capacity": 697,
+        "latency": 0.9272,
+        "reliability": 0.96054,
+        "load": 112.2706206250001,
+        "status": "active",
+        "effects": {}
+      },
+      "L2-02": {
+        "capacity": 707,
+        "latency": 0.9532,
+        "reliability": 0.98366,
+        "load": 87.78238325000004,
+        "status": "active",
+        "effects": {}
+      },
+      "L2-03": {
+        "capacity": 667,
+        "latency": 1.9789,
+        "reliability": 0.98613,
+        "load": 135.36406887500007,
+        "status": "active",
+        "effects": {}
+      },
+      "L2-04": {
+        "capacity": 683,
+        "latency": 0.3492,
+        "reliability": 0.99299,
+        "load": 171.03704799999971,
+        "status": "active",
+        "effects": {}
+      },
+      "L3-01": {
+        "capacity": 396,
+        "latency": 1.7457,
+        "reliability": 0.97502,
+        "load": 95.44635737500026,
+        "status": "active",
+        "effects": {}
+      },
+      "L3-02": {
+        "capacity": 367,
+        "latency": 0.4903,
+        "reliability": 0.99109,
+        "load": 119.72811062499996,
+        "status": "active",
+        "effects": {}
+      },
+      "L3-03": {
+        "capacity": 332,
+        "latency": 1.372,
+        "reliability": 0.96446,
+        "load": 110.71948112499997,
+        "status": "active",
+        "effects": {}
+      },
+      "L3-04": {
+        "capacity": 363,
+        "latency": 0.7902,
+        "reliability": 0.98455,
+        "load": 121.58144337499998,
+        "status": "active",
+        "effects": {}
+      },
+      "L3-05": {
+        "capacity": 238,
+        "latency": 0.3488,
+        "reliability": 0.98514,
+        "load": 99.14728800000002,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-01": {
+        "capacity": 107,
+        "latency": 0.2021,
+        "reliability": 0.97528,
+        "load": 62.46819412500005,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-02": {
+        "capacity": 152,
+        "latency": 1.504,
+        "reliability": 0.97436,
+        "load": 66.91921099999996,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-03": {
+        "capacity": 137,
+        "latency": 1.4033,
+        "reliability": 0.96036,
+        "load": 84.30298500000019,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-04": {
+        "capacity": 150,
+        "latency": 1.8276,
+        "reliability": 0.99627,
+        "load": 79.82106,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-05": {
+        "capacity": 118,
+        "latency": 1.8095,
+        "reliability": 0.96383,
+        "load": 45.938876000000015,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-06": {
+        "capacity": 197,
+        "latency": 0.9227,
+        "reliability": 0.98467,
+        "load": 37.70799599999994,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-07": {
+        "capacity": 158,
+        "latency": 0.5373,
+        "reliability": 0.98606,
+        "load": 47.03284499999994,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-08": {
+        "capacity": 122,
+        "latency": 1.8614,
+        "reliability": 0.96075,
+        "load": 64.99333724999995,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-09": {
+        "capacity": 174,
+        "latency": 1.9834,
+        "reliability": 0.99796,
+        "load": 53.70100100000005,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-10": {
+        "capacity": 146,
+        "latency": 0.5015,
+        "reliability": 0.98171,
+        "load": 56.50465887500002,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-11": {
+        "capacity": 192,
+        "latency": 0.5726,
+        "reliability": 0.98224,
+        "load": 108.50249287500013,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-12": {
+        "capacity": 146,
+        "latency": 0.6095,
+        "reliability": 0.97713,
+        "load": 51.28023200000009,
+        "status": "active",
+        "effects": {}
+      },
+      "L4-13": {
+        "capacity": 148,
+        "latency": 1.8749,
+        "reliability": 0.96862,
+        "load": 55.409266499999994,
+        "status": "active",
+        "effects": {}
+      }
+    },
+    "links": {
+      "E0001": {
+        "capacity": 134,
+        "latency": 2.5796,
+        "reliability": 0.98656,
+        "load": 56.60122924999999,
+        "status": "active",
+        "effects": {}
+      },
+      "E0002": {
+        "capacity": 194,
+        "latency": 10.6321,
+        "reliability": 0.96328,
+        "load": 88.260631875,
+        "status": "active",
+        "effects": {}
+      },
+      "E0003": {
+        "capacity": 189,
+        "latency": 4.6562,
+        "reliability": 0.95348,
+        "load": 110.33168075,
+        "status": "active",
+        "effects": {}
+      },
+      "E0004": {
+        "capacity": 178,
+        "latency": 2.8558,
+        "reliability": 0.95442,
+        "load": 78.99712962499996,
+        "status": "active",
+        "effects": {}
+      },
+      "E0005": {
+        "capacity": 68,
+        "latency": 14.6492,
+        "reliability": 0.97336,
+        "load": 44.25890887499995,
+        "status": "active",
+        "effects": {}
+      },
+      "E0006": {
+        "capacity": 116,
+        "latency": 12.2051,
+        "reliability": 0.99573,
+        "load": 49.27473050000001,
+        "status": "active",
+        "effects": {}
+      },
+      "E0007": {
+        "capacity": 53,
+        "latency": 4.7866,
+        "reliability": 0.99593,
+        "load": 45.755251625000035,
+        "status": "active",
+        "effects": {}
+      },
+      "E0008": {
+        "capacity": 99,
+        "latency": 17.9328,
+        "reliability": 0.95444,
+        "load": 34.47442025,
+        "status": "active",
+        "effects": {}
+      },
+      "E0009": {
+        "capacity": 85,
+        "latency": 4.9124,
+        "reliability": 0.96535,
+        "load": 43.03532299999997,
+        "status": "active",
+        "effects": {}
+      },
+      "E0010": {
+        "capacity": 75,
+        "latency": 18.9824,
+        "reliability": 0.95131,
+        "load": 58.407786374999965,
+        "status": "active",
+        "effects": {}
+      },
+      "E0011": {
+        "capacity": 94,
+        "latency": 6.0871,
+        "reliability": 0.98103,
+        "load": 72.560811625,
+        "status": "active",
+        "effects": {}
+      },
+      "E0012": {
+        "capacity": 63,
+        "latency": 7.2725,
+        "reliability": 0.97159,
+        "load": 29.803084749999996,
+        "status": "active",
+        "effects": {}
+      },
+      "E0013": {
+        "capacity": 85,
+        "latency": 12.5754,
+        "reliability": 0.96197,
+        "load": 33.998139250000015,
+        "status": "active",
+        "effects": {}
+      },
+      "E0014": {
+        "capacity": 41,
+        "latency": 18.0071,
+        "reliability": 0.99404,
+        "load": 27.35467700000001,
+        "status": "active",
+        "effects": {}
+      },
+      "E0015": {
+        "capacity": 78,
+        "latency": 13.2363,
+        "reliability": 0.96187,
+        "load": 19.353820000000002,
+        "status": "active",
+        "effects": {}
+      },
+      "E0016": {
+        "capacity": 56,
+        "latency": 3.4027,
+        "reliability": 0.97737,
+        "load": 16.869294000000007,
+        "status": "active",
+        "effects": {}
+      },
+      "E0017": {
+        "capacity": 44,
+        "latency": 11.7235,
+        "reliability": 0.99172,
+        "load": 28.22441512499999,
+        "status": "active",
+        "effects": {}
+      },
+      "E0018": {
+        "capacity": 70,
+        "latency": 3.8069,
+        "reliability": 0.99539,
+        "load": 31.45625175,
+        "status": "active",
+        "effects": {}
+      },
+      "E0019": {
+        "capacity": 74,
+        "latency": 6.6447,
+        "reliability": 0.97988,
+        "load": 40.45393200000003,
+        "status": "active",
+        "effects": {}
+      },
+      "E0020": {
+        "capacity": 85,
+        "latency": 3.4607,
+        "reliability": 0.97089,
+        "load": 22.272397,
+        "status": "active",
+        "effects": {}
+      },
+      "E0021": {
+        "capacity": 42,
+        "latency": 13.8198,
+        "reliability": 0.99436,
+        "load": 33.84515812500002,
+        "status": "active",
+        "effects": {}
+      },
+      "E0022": {
+        "capacity": 71,
+        "latency": 3.9698,
+        "reliability": 0.96744,
+        "load": 41.62769574999997,
+        "status": "active",
+        "effects": {}
+      },
+      "E0023": {
+        "capacity": 51,
+        "latency": 11.0568,
+        "reliability": 0.959,
+        "load": 43.85354125000003,
+        "status": "active",
+        "effects": {}
+      },
+      "E0024": {
+        "capacity": 90,
+        "latency": 15.6891,
+        "reliability": 0.99799,
+        "load": 13.550077125000005,
+        "status": "active",
+        "effects": {}
+      },
+      "E0025": {
+        "capacity": 52,
+        "latency": 19.4513,
+        "reliability": 0.96329,
+        "load": 29.039641874999987,
+        "status": "active",
+        "effects": {}
+      },
+      "E0026": {
+        "capacity": 58,
+        "latency": 15.221,
+        "reliability": 0.96182,
+        "load": 15.643160000000012,
+        "status": "active",
+        "effects": {}
+      },
+      "E0027": {
+        "capacity": 80,
+        "latency": 13.5279,
+        "reliability": 0.96902,
+        "load": 25.56371075,
+        "status": "active",
+        "effects": {}
+      },
+      "E0028": {
+        "capacity": 78,
+        "latency": 18.9232,
+        "reliability": 0.97813,
+        "load": 18.186088999999985,
+        "status": "active",
+        "effects": {}
+      },
+      "E0029": {
+        "capacity": 89,
+        "latency": 13.7076,
+        "reliability": 0.9698,
+        "load": 25.527951999999996,
+        "status": "active",
+        "effects": {}
+      },
+      "E0030": {
+        "capacity": 69,
+        "latency": 2.9856,
+        "reliability": 0.98139,
+        "load": 46.17900437500001,
+        "status": "active",
+        "effects": {}
+      },
+      "E0031": {
+        "capacity": 60,
+        "latency": 4.0481,
+        "reliability": 0.98703,
+        "load": 28.409667375000016,
+        "status": "active",
+        "effects": {}
+      },
+      "E0032": {
+        "capacity": 114,
+        "latency": 18.2985,
+        "reliability": 0.96517,
+        "load": 12.443317000000002,
+        "status": "active",
+        "effects": {}
+      },
+      "E0033": {
+        "capacity": 57,
+        "latency": 4.4397,
+        "reliability": 0.95793,
+        "load": 10.14096975,
+        "status": "active",
+        "effects": {}
+      },
+      "E0034": {
+        "capacity": 43,
+        "latency": 11.1163,
+        "reliability": 0.95781,
+        "load": 13.057539124999991,
+        "status": "active",
+        "effects": {}
+      },
+      "E0035": {
+        "capacity": 77,
+        "latency": 7.2722,
+        "reliability": 0.96506,
+        "load": 7.915869000000002,
+        "status": "active",
+        "effects": {}
+      },
+      "E0036": {
+        "capacity": 64,
+        "latency": 14.9156,
+        "reliability": 0.98681,
+        "load": 18.58419900000001,
+        "status": "active",
+        "effects": {}
+      },
+      "E0037": {
+        "capacity": 69,
+        "latency": 13.7898,
+        "reliability": 0.96691,
+        "load": 24.990899250000002,
+        "status": "active",
+        "effects": {}
+      },
+      "E0038": {
+        "capacity": 44,
+        "latency": 13.9178,
+        "reliability": 0.96349,
+        "load": 13.644034999999988,
+        "status": "active",
+        "effects": {}
+      },
+      "E0039": {
+        "capacity": 65,
+        "latency": 15.3106,
+        "reliability": 0.97079,
+        "load": 16.677786749999996,
+        "status": "active",
+        "effects": {}
+      },
+      "E0040": {
+        "capacity": 38,
+        "latency": 10.3857,
+        "reliability": 0.96176,
+        "load": 18.808429875,
+        "status": "active",
+        "effects": {}
+      },
+      "E0041": {
+        "capacity": 68,
+        "latency": 7.4545,
+        "reliability": 0.98703,
+        "load": 37.286674749999996,
+        "status": "active",
+        "effects": {}
+      },
+      "E0042": {
+        "capacity": 81,
+        "latency": 5.3431,
+        "reliability": 0.95356,
+        "load": 17.43507387499999,
+        "status": "active",
+        "effects": {}
+      },
+      "E0043": {
+        "capacity": 42,
+        "latency": 7.8692,
+        "reliability": 0.99138,
+        "load": 23.863973499999993,
+        "status": "active",
+        "effects": {}
+      }
+    },
+    "routes": {
+      "D00001": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-02"
+            ],
+            "links": [
+              "E0001"
+            ],
+            "amount": 6.156643
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00002": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-03"
+            ],
+            "links": [
+              "E0002"
+            ],
+            "amount": 11.497912
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00003": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-04",
+              "L3-01"
+            ],
+            "links": [
+              "E0003",
+              "E0007"
+            ],
+            "amount": 12.495985999999998
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00004": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-04",
+              "L3-02"
+            ],
+            "links": [
+              "E0003",
+              "E0011"
+            ],
+            "amount": 10.098876999999998
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00005": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-03",
+              "L3-03"
+            ],
+            "links": [
+              "E0002",
+              "E0006"
+            ],
+            "amount": 7.4180399999999995
+          }
+        ],
+        "dropped": 6.661338147750939e-16
+      },
+      "D00006": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-04",
+              "L3-05"
+            ],
+            "links": [
+              "E0003",
+              "E0009"
+            ],
+            "amount": 6.667534999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00007": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-02",
+              "L4-01"
+            ],
+            "links": [
+              "E0001",
+              "E0031"
+            ],
+            "amount": 11.130057
+          }
+        ],
+        "dropped": 1.7763568394002505e-15
+      },
+      "D00008": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-03",
+              "L3-03",
+              "L4-02"
+            ],
+            "links": [
+              "E0002",
+              "E0006",
+              "E0019"
+            ],
+            "amount": 6.466362999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00009": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-04",
+              "L3-01",
+              "L4-03"
+            ],
+            "links": [
+              "E0003",
+              "E0007",
+              "E0022"
+            ],
+            "amount": 9.770777
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00010": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-04",
+              "L3-02",
+              "L4-04"
+            ],
+            "links": [
+              "E0003",
+              "E0011",
+              "E0015"
+            ],
+            "amount": 12.499474
+          }
+        ],
+        "dropped": 1.7763568394002505e-15
+      },
+      "D00011": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-01",
+              "L4-11",
+              "L4-07"
+            ],
+            "links": [
+              "E0004",
+              "E0030",
+              "E0040"
+            ],
+            "amount": 8.873201
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00012": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-04",
+              "L3-05",
+              "L4-08"
+            ],
+            "links": [
+              "E0003",
+              "E0009",
+              "E0018"
+            ],
+            "amount": 7.797756
+          },
+          {
+            "nodes": [
+              "HQ",
+              "L2-01",
+              "L4-11",
+              "L4-08"
+            ],
+            "links": [
+              "E0004",
+              "E0030",
+              "E0041"
+            ],
+            "amount": 2.599252
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00013": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-01",
+              "L4-11"
+            ],
+            "links": [
+              "E0004",
+              "E0030"
+            ],
+            "amount": 7.577821999999999
+          }
+        ],
+        "dropped": 6.661338147750939e-16
+      },
+      "D00014": {
+        "paths": [
+          {
+            "nodes": [
+              "HQ",
+              "L2-04",
+              "L3-02",
+              "L4-10",
+              "L4-12"
+            ],
+            "links": [
+              "E0003",
+              "E0011",
+              "E0012",
+              "E0042"
+            ],
+            "amount": 3.8498966250000004
+          },
+          {
+            "nodes": [
+              "HQ",
+              "L2-03",
+              "L3-04",
+              "L4-12"
+            ],
+            "links": [
+              "E0002",
+              "E0010",
+              "E0021"
+            ],
+            "amount": 6.416494375
+          }
+        ],
+        "dropped": 1.3322676295501878e-15
+      },
+      "D00015": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0004"
+            ],
+            "amount": 9.777149
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00019": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-02",
+              "HQ"
+            ],
+            "links": [
+              "E0001"
+            ],
+            "amount": 6.326447
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00024": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-03",
+              "HQ"
+            ],
+            "links": [
+              "E0002"
+            ],
+            "amount": 12.150873999999998
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00030": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "HQ"
+            ],
+            "links": [
+              "E0003"
+            ],
+            "amount": 10.457777
+          }
+        ],
+        "dropped": 8.881784197001252e-16
+      },
+      "D00038": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-01",
+              "L2-04",
+              "HQ"
+            ],
+            "links": [
+              "E0007",
+              "E0003"
+            ],
+            "amount": 12.607963
+          }
+        ],
+        "dropped": 1.3322676295501878e-15
+      },
+      "D00043": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-02",
+              "L2-04",
+              "HQ"
+            ],
+            "links": [
+              "E0011",
+              "E0003"
+            ],
+            "amount": 8.898733
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00057": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-05",
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0008",
+              "E0004"
+            ],
+            "amount": 11.524888
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00062": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-01",
+              "L2-02",
+              "HQ"
+            ],
+            "links": [
+              "E0031",
+              "E0001"
+            ],
+            "amount": 12.443834999999996
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00067": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-02",
+              "L3-03",
+              "L2-03",
+              "HQ"
+            ],
+            "links": [
+              "E0019",
+              "E0006",
+              "E0002"
+            ],
+            "amount": 8.340616375
+          },
+          {
+            "nodes": [
+              "L4-02",
+              "L3-03",
+              "L2-02",
+              "HQ"
+            ],
+            "links": [
+              "E0019",
+              "E0005",
+              "E0001"
+            ],
+            "amount": 1.191516625
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00074": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L3-04",
+              "L2-03",
+              "HQ"
+            ],
+            "links": [
+              "E0023",
+              "E0010",
+              "E0002"
+            ],
+            "amount": 11.116901250000002
+          },
+          {
+            "nodes": [
+              "L4-03",
+              "L3-01",
+              "L4-11",
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0022",
+              "E0013",
+              "E0030",
+              "E0004"
+            ],
+            "amount": 1.58812875
+          }
+        ],
+        "dropped": 1.7763568394002505e-15
+      },
+      "D00082": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-04",
+              "L4-09",
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0037",
+              "E0029",
+              "E0004"
+            ],
+            "amount": 10.088694999999998
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00089": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-05",
+              "L3-05",
+              "L2-04",
+              "HQ"
+            ],
+            "links": [
+              "E0014",
+              "E0009",
+              "E0003"
+            ],
+            "amount": 5.529942500000001
+          },
+          {
+            "nodes": [
+              "L4-05",
+              "L3-05",
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0014",
+              "E0008",
+              "E0004"
+            ],
+            "amount": 3.3179654999999983
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00100": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-07",
+              "L3-03",
+              "L2-02",
+              "HQ"
+            ],
+            "links": [
+              "E0017",
+              "E0005",
+              "E0001"
+            ],
+            "amount": 8.74615725
+          },
+          {
+            "nodes": [
+              "L4-07",
+              "L4-11",
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0040",
+              "E0030",
+              "E0004"
+            ],
+            "amount": 1.457692875
+          },
+          {
+            "nodes": [
+              "L4-07",
+              "L3-03",
+              "L2-03",
+              "HQ"
+            ],
+            "links": [
+              "E0017",
+              "E0006",
+              "E0002"
+            ],
+            "amount": 1.457692875
+          }
+        ],
+        "dropped": 4.440892098500626e-16
+      },
+      "D00105": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L4-11",
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0041",
+              "E0030",
+              "E0004"
+            ],
+            "amount": 6.385382249999998
+          },
+          {
+            "nodes": [
+              "L4-08",
+              "L3-05",
+              "L2-04",
+              "HQ"
+            ],
+            "links": [
+              "E0018",
+              "E0009",
+              "E0003"
+            ],
+            "amount": 2.12846075
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00113": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-09",
+              "L2-01",
+              "HQ"
+            ],
+            "links": [
+              "E0029",
+              "E0004"
+            ],
+            "amount": 12.588739999999998
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00117": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-10",
+              "L3-02",
+              "L2-04",
+              "HQ"
+            ],
+            "links": [
+              "E0012",
+              "E0011",
+              "E0003"
+            ],
+            "amount": 6.037999625
+          },
+          {
+            "nodes": [
+              "L4-10",
+              "L4-01",
+              "L2-02",
+              "HQ"
+            ],
+            "links": [
+              "E0034",
+              "E0031",
+              "E0001"
+            ],
+            "amount": 0.862571375
+          }
+        ],
+        "dropped": 6.661338147750939e-16
+      },
+      "D00125": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-12",
+              "L3-04",
+              "L2-03",
+              "HQ"
+            ],
+            "links": [
+              "E0021",
+              "E0010",
+              "E0002"
+            ],
+            "amount": 10.43352275
+          },
+          {
+            "nodes": [
+              "L4-12",
+              "L4-10",
+              "L3-02",
+              "L2-04",
+              "HQ"
+            ],
+            "links": [
+              "E0042",
+              "E0012",
+              "E0011",
+              "E0003"
+            ],
+            "amount": 1.49050325
+          }
+        ],
+        "dropped": 1.3322676295501878e-15
+      },
+      "D00132": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L3-03",
+              "L2-02",
+              "HQ"
+            ],
+            "links": [
+              "E0027",
+              "E0005",
+              "E0001"
+            ],
+            "amount": 5.711236
+          },
+          {
+            "nodes": [
+              "L4-13",
+              "L3-03",
+              "L2-03",
+              "HQ"
+            ],
+            "links": [
+              "E0027",
+              "E0006",
+              "E0002"
+            ],
+            "amount": 5.711236
+          }
+        ],
+        "dropped": 1.3322676295501878e-15
+      },
+      "D00016": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-01",
+              "L3-05"
+            ],
+            "links": [
+              "E0008"
+            ],
+            "amount": 6.642052
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00017": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-01",
+              "L3-05",
+              "L4-05"
+            ],
+            "links": [
+              "E0008",
+              "E0014"
+            ],
+            "amount": 6.112274
+          }
+        ],
+        "dropped": 6.661338147750939e-16
+      },
+      "D00018": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-01",
+              "L4-11",
+              "L4-08"
+            ],
+            "links": [
+              "E0030",
+              "E0041"
+            ],
+            "amount": 3.9400864999999996
+          },
+          {
+            "nodes": [
+              "L2-01",
+              "L3-05",
+              "L4-08"
+            ],
+            "links": [
+              "E0008",
+              "E0018"
+            ],
+            "amount": 0.5628695
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00020": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-02",
+              "L3-03"
+            ],
+            "links": [
+              "E0005"
+            ],
+            "amount": 4.7274259999999995
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00021": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-02",
+              "L3-03",
+              "L4-02"
+            ],
+            "links": [
+              "E0005",
+              "E0019"
+            ],
+            "amount": 7.377492
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00023": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-02",
+              "L3-03",
+              "L4-07"
+            ],
+            "links": [
+              "E0005",
+              "E0017"
+            ],
+            "amount": 3.462271
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00026": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-03",
+              "L3-04",
+              "L4-03"
+            ],
+            "links": [
+              "E0010",
+              "E0023"
+            ],
+            "amount": 5.085532999999999
+          }
+        ],
+        "dropped": 8.881784197001252e-16
+      },
+      "D00028": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-03",
+              "L3-04",
+              "L4-12"
+            ],
+            "links": [
+              "E0010",
+              "E0021"
+            ],
+            "amount": 7.049619
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00029": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-03",
+              "L3-03",
+              "L4-13"
+            ],
+            "links": [
+              "E0006",
+              "E0027"
+            ],
+            "amount": 7.681307
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00031": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "L3-01"
+            ],
+            "links": [
+              "E0007"
+            ],
+            "amount": 4.609349
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00032": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "L3-02"
+            ],
+            "links": [
+              "E0011"
+            ],
+            "amount": 7.526757999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00033": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "L3-02",
+              "L4-06"
+            ],
+            "links": [
+              "E0011",
+              "E0025"
+            ],
+            "amount": 7.292458999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00034": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "L3-05",
+              "L4-08"
+            ],
+            "links": [
+              "E0009",
+              "E0018"
+            ],
+            "amount": 3.0309689999999994
+          }
+        ],
+        "dropped": 5.551115123125783e-16
+      },
+      "D00035": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "L3-02",
+              "L4-10"
+            ],
+            "links": [
+              "E0011",
+              "E0012"
+            ],
+            "amount": 3.1217739999999994
+          }
+        ],
+        "dropped": 1.1102230246251565e-16
+      },
+      "D00036": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "L3-01",
+              "L4-11"
+            ],
+            "links": [
+              "E0007",
+              "E0013"
+            ],
+            "amount": 2.6768515
+          },
+          {
+            "nodes": [
+              "L2-04",
+              "L3-05",
+              "L4-08",
+              "L4-11"
+            ],
+            "links": [
+              "E0009",
+              "E0018",
+              "E0041"
+            ],
+            "amount": 2.6768515
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00039": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-01",
+              "L2-04"
+            ],
+            "links": [
+              "E0007"
+            ],
+            "amount": 2.9393619999999996
+          }
+        ],
+        "dropped": 5.551115123125783e-16
+      },
+      "D00042": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-01",
+              "L4-11"
+            ],
+            "links": [
+              "E0013"
+            ],
+            "amount": 7.342838999999999
+          }
+        ],
+        "dropped": 1.1102230246251565e-15
+      },
+      "D00044": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-02",
+              "L2-04"
+            ],
+            "links": [
+              "E0011"
+            ],
+            "amount": 4.033386
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00045": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-02",
+              "L4-01"
+            ],
+            "links": [
+              "E0028"
+            ],
+            "amount": 6.418549999999998
+          }
+        ],
+        "dropped": 1.3322676295501878e-15
+      },
+      "D00046": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-02",
+              "L4-04"
+            ],
+            "links": [
+              "E0015"
+            ],
+            "amount": 4.500252
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00047": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-02",
+              "L4-10"
+            ],
+            "links": [
+              "E0012"
+            ],
+            "amount": 6.239339999999999
+          }
+        ],
+        "dropped": 1.1102230246251565e-15
+      },
+      "D00048": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-03",
+              "L2-03"
+            ],
+            "links": [
+              "E0006"
+            ],
+            "amount": 5.006599
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00050": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-04",
+              "L2-03"
+            ],
+            "links": [
+              "E0010"
+            ],
+            "amount": 6.9349609999999995
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00052": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-04",
+              "L4-02"
+            ],
+            "links": [
+              "E0020"
+            ],
+            "amount": 7.697799999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00053": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-04",
+              "L4-03"
+            ],
+            "links": [
+              "E0023"
+            ],
+            "amount": 6.310842999999999
+          }
+        ],
+        "dropped": 1.1102230246251565e-15
+      },
+      "D00058": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-05",
+              "L2-04"
+            ],
+            "links": [
+              "E0009"
+            ],
+            "amount": 5.563346
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00063": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-01",
+              "L3-02"
+            ],
+            "links": [
+              "E0028"
+            ],
+            "amount": 4.107672
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00068": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-02",
+              "L3-03",
+              "L2-02"
+            ],
+            "links": [
+              "E0019",
+              "E0005"
+            ],
+            "amount": 7.064885
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00069": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-02",
+              "L3-03",
+              "L2-03"
+            ],
+            "links": [
+              "E0019",
+              "E0006"
+            ],
+            "amount": 3.974663
+          }
+        ],
+        "dropped": 3.3306690738754696e-16
+      },
+      "D00070": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-02",
+              "L3-04"
+            ],
+            "links": [
+              "E0020"
+            ],
+            "amount": 5.544739
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00075": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L3-01"
+            ],
+            "links": [
+              "E0022"
+            ],
+            "amount": 2.85102
+          }
+        ],
+        "dropped": 4.440892098500626e-16
+      },
+      "D00076": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L3-04"
+            ],
+            "links": [
+              "E0023"
+            ],
+            "amount": 6.535026
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00083": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-04",
+              "L3-04",
+              "L2-03"
+            ],
+            "links": [
+              "E0016",
+              "E0010"
+            ],
+            "amount": 4.123452
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00084": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-04",
+              "L3-04"
+            ],
+            "links": [
+              "E0016"
+            ],
+            "amount": 6.150281999999999
+          }
+        ],
+        "dropped": 2.220446049250313e-16
+      },
+      "D00090": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-05",
+              "L3-05",
+              "L2-04"
+            ],
+            "links": [
+              "E0014",
+              "E0009"
+            ],
+            "amount": 3.0004759999999995
+          }
+        ],
+        "dropped": 5.551115123125783e-16
+      },
+      "D00091": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-05",
+              "L3-05"
+            ],
+            "links": [
+              "E0014"
+            ],
+            "amount": 4.921647
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00094": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-06",
+              "L3-02",
+              "L2-04"
+            ],
+            "links": [
+              "E0025",
+              "E0011"
+            ],
+            "amount": 4.584741875
+          },
+          {
+            "nodes": [
+              "L4-06",
+              "L3-01",
+              "L2-04"
+            ],
+            "links": [
+              "E0024",
+              "E0007"
+            ],
+            "amount": 0.654963125
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00095": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-06",
+              "L3-01"
+            ],
+            "links": [
+              "E0024"
+            ],
+            "amount": 3.786735
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00096": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-06",
+              "L3-02"
+            ],
+            "links": [
+              "E0025"
+            ],
+            "amount": 4.403328
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00101": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-07",
+              "L3-03",
+              "L2-02"
+            ],
+            "links": [
+              "E0017",
+              "E0005"
+            ],
+            "amount": 4.575875999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00102": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-07",
+              "L3-03"
+            ],
+            "links": [
+              "E0017"
+            ],
+            "amount": 4.687514
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00106": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L4-11",
+              "L2-01"
+            ],
+            "links": [
+              "E0041",
+              "E0030"
+            ],
+            "amount": 2.25877
+          },
+          {
+            "nodes": [
+              "L4-08",
+              "L3-05",
+              "L2-01"
+            ],
+            "links": [
+              "E0018",
+              "E0008"
+            ],
+            "amount": 2.25877
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00107": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L3-05",
+              "L2-04"
+            ],
+            "links": [
+              "E0018",
+              "E0009"
+            ],
+            "amount": 5.867870999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00114": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-09",
+              "L3-05"
+            ],
+            "links": [
+              "E0026"
+            ],
+            "amount": 4.906128
+          }
+        ],
+        "dropped": 2.220446049250313e-16
+      },
+      "D00123": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-11",
+              "L2-01"
+            ],
+            "links": [
+              "E0030"
+            ],
+            "amount": 6.489666999999999
+          }
+        ],
+        "dropped": 6.661338147750939e-16
+      },
+      "D00126": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-12",
+              "L3-04",
+              "L2-03"
+            ],
+            "links": [
+              "E0021",
+              "E0010"
+            ],
+            "amount": 5.666960999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00134": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L3-03"
+            ],
+            "links": [
+              "E0027"
+            ],
+            "amount": 5.387193999999999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00025": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-03",
+              "HQ",
+              "L2-02"
+            ],
+            "links": [
+              "E0002",
+              "E0001"
+            ],
+            "amount": 4.032766
+          }
+        ],
+        "dropped": 6.661338147750939e-16
+      },
+      "D00040": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-01",
+              "L4-06",
+              "L3-02"
+            ],
+            "links": [
+              "E0024",
+              "E0025"
+            ],
+            "amount": 1.842561
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00051": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-04",
+              "L4-03",
+              "L3-01"
+            ],
+            "links": [
+              "E0023",
+              "E0022"
+            ],
+            "amount": 4.446573999999999
+          }
+        ],
+        "dropped": 8.881784197001252e-16
+      },
+      "D00059": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-05",
+              "L2-01",
+              "HQ",
+              "L2-03",
+              "L3-03"
+            ],
+            "links": [
+              "E0008",
+              "E0004",
+              "E0002",
+              "E0006"
+            ],
+            "amount": 3.21821325
+          },
+          {
+            "nodes": [
+              "L3-05",
+              "L4-08",
+              "L4-11",
+              "L4-13",
+              "L3-03"
+            ],
+            "links": [
+              "E0018",
+              "E0041",
+              "E0043",
+              "E0027"
+            ],
+            "amount": 1.07273775
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00065": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-01",
+              "L4-09",
+              "L4-04"
+            ],
+            "links": [
+              "E0033",
+              "E0037"
+            ],
+            "amount": 3.7516
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00066": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-01",
+              "L4-10",
+              "L4-12"
+            ],
+            "links": [
+              "E0034",
+              "E0042"
+            ],
+            "amount": 1.9363209999999997
+          }
+        ],
+        "dropped": 2.7755575615628914e-16
+      },
+      "D00071": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-02",
+              "L4-04"
+            ],
+            "links": [
+              "E0035"
+            ],
+            "amount": 3.233725
+          }
+        ],
+        "dropped": 3.3306690738754696e-16
+      },
+      "D00072": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-02",
+              "L3-04",
+              "L4-03",
+              "L4-05"
+            ],
+            "links": [
+              "E0020",
+              "E0023",
+              "E0036"
+            ],
+            "amount": 3.5335419999999997
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00073": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-02",
+              "L4-04",
+              "L4-13",
+              "L4-11"
+            ],
+            "links": [
+              "E0035",
+              "E0039",
+              "E0043"
+            ],
+            "amount": 2.579274
+          }
+        ],
+        "dropped": 2.220446049250313e-16
+      },
+      "D00077": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L3-04",
+              "L3-02",
+              "L4-01"
+            ],
+            "links": [
+              "E0023",
+              "E0032",
+              "E0028"
+            ],
+            "amount": 2.7134039999999997
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00078": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L3-04",
+              "L4-04"
+            ],
+            "links": [
+              "E0023",
+              "E0016"
+            ],
+            "amount": 2.893963
+          }
+        ],
+        "dropped": 3.3306690738754696e-16
+      },
+      "D00079": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L4-05"
+            ],
+            "links": [
+              "E0036"
+            ],
+            "amount": 3.268322
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00080": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L3-01",
+              "L4-11",
+              "L4-07"
+            ],
+            "links": [
+              "E0022",
+              "E0013",
+              "E0040"
+            ],
+            "amount": 2.043969
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00081": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-03",
+              "L3-01",
+              "L4-11"
+            ],
+            "links": [
+              "E0022",
+              "E0013"
+            ],
+            "amount": 3.265217
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00085": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-04",
+              "L4-09",
+              "L4-01"
+            ],
+            "links": [
+              "E0037",
+              "E0033"
+            ],
+            "amount": 2.497025
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00086": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-04",
+              "L4-13",
+              "L4-11",
+              "L4-08"
+            ],
+            "links": [
+              "E0039",
+              "E0043",
+              "E0041"
+            ],
+            "amount": 1.537316
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00087": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-04",
+              "L4-09"
+            ],
+            "links": [
+              "E0037"
+            ],
+            "amount": 4.163406
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00088": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-04",
+              "L4-10"
+            ],
+            "links": [
+              "E0038"
+            ],
+            "amount": 3.143877
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00092": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-05",
+              "L4-03",
+              "L3-01",
+              "L4-11",
+              "L4-07"
+            ],
+            "links": [
+              "E0036",
+              "E0022",
+              "E0013",
+              "E0040"
+            ],
+            "amount": 2.5663679999999998
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00093": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-05",
+              "L4-03",
+              "L3-01",
+              "L4-11"
+            ],
+            "links": [
+              "E0036",
+              "E0022",
+              "E0013"
+            ],
+            "amount": 3.373681
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00098": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-06",
+              "L3-01",
+              "L4-03",
+              "L4-05"
+            ],
+            "links": [
+              "E0024",
+              "E0022",
+              "E0036"
+            ],
+            "amount": 2.403766
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00099": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-06",
+              "L3-01",
+              "L4-11"
+            ],
+            "links": [
+              "E0024",
+              "E0013"
+            ],
+            "amount": 1.8228899999999997
+          }
+        ],
+        "dropped": 1.6653345369377348e-16
+      },
+      "D00103": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-07",
+              "L3-03",
+              "L2-02",
+              "L4-01"
+            ],
+            "links": [
+              "E0017",
+              "E0005",
+              "E0031"
+            ],
+            "amount": 1.402049
+          }
+        ],
+        "dropped": 1.6653345369377348e-16
+      },
+      "D00104": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-07",
+              "L3-03",
+              "L4-02"
+            ],
+            "links": [
+              "E0017",
+              "E0019"
+            ],
+            "amount": 2.3154089999999994
+          }
+        ],
+        "dropped": 4.440892098500626e-16
+      },
+      "D00108": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L4-11",
+              "L4-13",
+              "L4-04",
+              "L4-02"
+            ],
+            "links": [
+              "E0041",
+              "E0043",
+              "E0039",
+              "E0035"
+            ],
+            "amount": 1.3142937499999998
+          },
+          {
+            "nodes": [
+              "L4-08",
+              "L3-05",
+              "L4-09",
+              "L4-04",
+              "L4-02"
+            ],
+            "links": [
+              "E0018",
+              "E0026",
+              "E0037",
+              "E0035"
+            ],
+            "amount": 0.78857625
+          }
+        ],
+        "dropped": 3.3306690738754696e-16
+      },
+      "D00109": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L4-11",
+              "L3-01",
+              "L4-03"
+            ],
+            "links": [
+              "E0041",
+              "E0013",
+              "E0022"
+            ],
+            "amount": 2.443115
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00110": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L4-11",
+              "L4-07"
+            ],
+            "links": [
+              "E0041",
+              "E0040"
+            ],
+            "amount": 3.0298109999999996
+          }
+        ],
+        "dropped": 1.1102230246251565e-16
+      },
+      "D00111": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L4-11"
+            ],
+            "links": [
+              "E0041"
+            ],
+            "amount": 4.063684
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00112": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-08",
+              "L3-05",
+              "L4-09",
+              "L4-01",
+              "L4-10",
+              "L4-12"
+            ],
+            "links": [
+              "E0018",
+              "E0026",
+              "E0033",
+              "E0034",
+              "E0042"
+            ],
+            "amount": 3.159738
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00115": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-09",
+              "L3-05",
+              "L4-05"
+            ],
+            "links": [
+              "E0026",
+              "E0014"
+            ],
+            "amount": 4.472372
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00116": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-09",
+              "L2-01",
+              "L4-11"
+            ],
+            "links": [
+              "E0029",
+              "E0030"
+            ],
+            "amount": 2.850517
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00118": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-10",
+              "L4-01"
+            ],
+            "links": [
+              "E0034"
+            ],
+            "amount": 1.987793
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00119": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-10",
+              "L4-04"
+            ],
+            "links": [
+              "E0038"
+            ],
+            "amount": 1.6073489999999997
+          }
+        ],
+        "dropped": 1.6653345369377348e-16
+      },
+      "D00120": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-10",
+              "L3-02",
+              "L4-06"
+            ],
+            "links": [
+              "E0012",
+              "E0025"
+            ],
+            "amount": 2.129875
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00121": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-10",
+              "L4-04",
+              "L4-13",
+              "L4-11"
+            ],
+            "links": [
+              "E0038",
+              "E0039",
+              "E0043"
+            ],
+            "amount": 1.5724769999999997
+          }
+        ],
+        "dropped": 5.551115123125783e-17
+      },
+      "D00122": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-10",
+              "L4-04",
+              "L4-13"
+            ],
+            "links": [
+              "E0038",
+              "E0039"
+            ],
+            "amount": 2.565368
+          }
+        ],
+        "dropped": 3.3306690738754696e-16
+      },
+      "D00124": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-11",
+              "L4-08"
+            ],
+            "links": [
+              "E0041"
+            ],
+            "amount": 4.475335
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00128": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-12",
+              "L4-10",
+              "L4-01"
+            ],
+            "links": [
+              "E0042",
+              "E0034"
+            ],
+            "amount": 4.378509
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00129": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-12",
+              "L3-04",
+              "L4-02"
+            ],
+            "links": [
+              "E0021",
+              "E0020"
+            ],
+            "amount": 1.773329
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00130": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-12",
+              "L3-04",
+              "L4-02",
+              "L3-03",
+              "L4-07"
+            ],
+            "links": [
+              "E0021",
+              "E0020",
+              "E0019",
+              "E0017"
+            ],
+            "amount": 1.5774459999999997
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00131": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-12",
+              "L4-10",
+              "L4-04",
+              "L4-13",
+              "L4-11"
+            ],
+            "links": [
+              "E0042",
+              "E0038",
+              "E0039",
+              "E0043"
+            ],
+            "amount": 2.620106
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00135": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L4-11",
+              "L3-01",
+              "L4-03"
+            ],
+            "links": [
+              "E0043",
+              "E0013",
+              "E0022"
+            ],
+            "amount": 3.43656
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00136": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L4-11",
+              "L3-01",
+              "L4-03",
+              "L4-05"
+            ],
+            "links": [
+              "E0043",
+              "E0013",
+              "E0022",
+              "E0036"
+            ],
+            "amount": 3.4385199999999996
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00137": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L4-11",
+              "L4-08"
+            ],
+            "links": [
+              "E0043",
+              "E0041"
+            ],
+            "amount": 1.49004
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00138": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L4-04",
+              "L4-10"
+            ],
+            "links": [
+              "E0039",
+              "E0038"
+            ],
+            "amount": 2.134858
+          }
+        ],
+        "dropped": 3.3306690738754696e-16
+      },
+      "D00139": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L4-11"
+            ],
+            "links": [
+              "E0043"
+            ],
+            "amount": 3.4815519999999998
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00022": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-02",
+              "L4-01",
+              "L3-02",
+              "L4-06"
+            ],
+            "links": [
+              "E0031",
+              "E0028",
+              "E0025"
+            ],
+            "amount": 2.571155
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00027": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-03",
+              "L3-04",
+              "L3-02",
+              "L4-10"
+            ],
+            "links": [
+              "E0010",
+              "E0032",
+              "E0012"
+            ],
+            "amount": 1.580342
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00037": {
+        "paths": [
+          {
+            "nodes": [
+              "L2-04",
+              "L3-02",
+              "L4-04",
+              "L4-13"
+            ],
+            "links": [
+              "E0011",
+              "E0015",
+              "E0039"
+            ],
+            "amount": 2.354094
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00041": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-01",
+              "L4-06",
+              "L3-02",
+              "L4-10"
+            ],
+            "links": [
+              "E0024",
+              "E0025",
+              "E0012"
+            ],
+            "amount": 3.039162
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00049": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-03",
+              "L4-02",
+              "L3-04",
+              "L4-03"
+            ],
+            "links": [
+              "E0019",
+              "E0020",
+              "E0023"
+            ],
+            "amount": 1.217755
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00054": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-04",
+              "L4-04",
+              "L4-09",
+              "L3-05",
+              "L4-08"
+            ],
+            "links": [
+              "E0016",
+              "E0037",
+              "E0026",
+              "E0018"
+            ],
+            "amount": 1.5837389999999998
+          },
+          {
+            "nodes": [
+              "L3-04",
+              "L3-02",
+              "L2-04",
+              "L3-05",
+              "L4-08"
+            ],
+            "links": [
+              "E0032",
+              "E0011",
+              "E0009",
+              "E0018"
+            ],
+            "amount": 0.527913
+          }
+        ],
+        "dropped": 3.3306690738754696e-16
+      },
+      "D00055": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-04",
+              "L4-04",
+              "L4-09"
+            ],
+            "links": [
+              "E0016",
+              "E0037"
+            ],
+            "amount": 2.117858
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00056": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-04",
+              "L3-02",
+              "L4-10"
+            ],
+            "links": [
+              "E0032",
+              "E0012"
+            ],
+            "amount": 2.06999
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00060": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-05",
+              "L2-01",
+              "L4-11",
+              "L4-07"
+            ],
+            "links": [
+              "E0008",
+              "E0030",
+              "E0040"
+            ],
+            "amount": 0.8373879999999999
+          }
+        ],
+        "dropped": 1.3877787807814457e-16
+      },
+      "D00061": {
+        "paths": [
+          {
+            "nodes": [
+              "L3-05",
+              "L4-09",
+              "L4-01",
+              "L4-10"
+            ],
+            "links": [
+              "E0026",
+              "E0033",
+              "E0034"
+            ],
+            "amount": 0.73260675
+          },
+          {
+            "nodes": [
+              "L3-05",
+              "L2-04",
+              "L3-02",
+              "L4-10"
+            ],
+            "links": [
+              "E0009",
+              "E0011",
+              "E0012"
+            ],
+            "amount": 0.24420225
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00064": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-01",
+              "L3-02",
+              "L3-04"
+            ],
+            "links": [
+              "E0028",
+              "E0032"
+            ],
+            "amount": 2.3753079999999995
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00097": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-06",
+              "L3-02",
+              "L3-04"
+            ],
+            "links": [
+              "E0025",
+              "E0032"
+            ],
+            "amount": 3.1763599999999994
+          }
+        ],
+        "dropped": 5.551115123125783e-16
+      },
+      "D00127": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-12",
+              "L3-04",
+              "L4-02",
+              "L3-03"
+            ],
+            "links": [
+              "E0021",
+              "E0020",
+              "E0019"
+            ],
+            "amount": 0.927786
+          }
+        ],
+        "dropped": 0.0
+      },
+      "D00133": {
+        "paths": [
+          {
+            "nodes": [
+              "L4-13",
+              "L4-11",
+              "L2-01"
+            ],
+            "links": [
+              "E0043",
+              "E0030"
+            ],
+            "amount": 1.321097
+          }
+        ],
+        "dropped": 0.0
+      }
+    },
+    "overload": {}
+  },
+  "traffic_generation": {
+    "seed": 100101,
+    "scale": 0.65
+  }
+}
