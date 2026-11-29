@@ -79,38 +79,73 @@ async function runAIPrediction() {
 }
 function renderReplay() {
     if (!result) { $('panel').innerHTML = `<span class="section-label">EXPERIENCE REPLAY</span><h2>No recording yet</h2><p>Run a simulation from Incidents, or open one from Saved experiences.</p><button id="return-incidents" class="primary wide">Set up incidents →</button>`; listen('return-incidents', 'click', () => setStage('incidents')); return; } const s = currentState(); $('panel').innerHTML = `<div class="section"><span class="section-label">RECORDED EXPERIENCE</span><h2>Follow each change</h2><p>Only decision events are recorded. Move through the timeline below the graph.</p>${loadSummary(s)}${routePicker()}</div>
-    <div class="section">
-    <span class="section-label">AI CASCADE PREDICTION</span>
-    <h2>Failure risk analysis</h2>
+   <div class="section">
+    <span class="section-label">AI NETWORK IMPACT ASSESSMENT</span>
+
+    <h2>Network impact analysis</h2>
+
     <p>
-        Predict which network components are most likely to fail
-        after the recorded incident.
+        Analyze how severely the recorded incident could affect
+        the network and identify the components with the highest
+        predicted impact.
     </p>
 
     <button id="run-ai-prediction" class="primary wide">
-        ${prediction ? 'Run AI Prediction Again' : 'Run AI Prediction'}
+        ${prediction ? 'Run AI Analysis Again' : 'Run AI Analysis'}
     </button>
 
     ${prediction ? `
         <div class="ai-result">
-            <div class="metric">
+
+            <div class="ai-impact-summary">
+                <div class="metric">
+                    <small>NETWORK IMPACT</small>
+                    <strong>
+                        ${prediction.network_impact.score.toFixed(1)}
+                        <span>/100</span>
+                    </strong>
+                </div>
+
+                <div class="metric">
+                    <small>IMPACT LEVEL</small>
+                    <strong>
+                        ${esc(prediction.network_impact.level)}
+                    </strong>
+                </div>
+
+                <div class="metric">
+                    <small>AFFECTED COMPONENTS</small>
+                    <strong>
+                        ${prediction.network_impact.affected_components}
+                    </strong>
+                </div>
+            </div>
+
+            <div class="ai-prediction-summary">
                 <small>INCIDENT</small>
-                <strong>${esc(prediction.incident.target)}</strong>
+                <strong>
+                    ${esc(prediction.incident.target)}
+                </strong>
             </div>
 
             <div class="ai-prediction-summary">
                 <small>PREDICTION POINT</small>
-                <strong>Event sequence ${prediction.prediction_seq}</strong>
+                <strong>
+                    Event sequence ${prediction.prediction_seq}
+                </strong>
             </div>
 
-            <h3>Highest-risk components</h3>
+            <h3>Highest-impact components</h3>
 
             <div class="ai-risk-list">
                 ${prediction.components.map(c => `
                     <div class="ai-risk-row">
+
                         <div class="ai-risk-component">
                             <b>${esc(c.component_id)}</b>
-                            <small>${esc(c.component_type)}</small>
+                            <small>
+                                ${esc(c.component_type)}
+                            </small>
                         </div>
 
                         <div class="ai-risk-load">
@@ -118,16 +153,23 @@ function renderReplay() {
                         </div>
 
                         <div class="ai-risk-value">
-                            ${(c.risk * 100).toFixed(1)}%
+                            ${c.impact.toFixed(1)}
                         </div>
+
+                        <div class="ai-risk-probability">
+                            ${(c.risk * 100).toFixed(1)}% risk
+                        </div>
+
                     </div>
                 `).join('')}
             </div>
+
         </div>
     ` : `
         <p class="help">
-            The AI model will analyze the network state immediately after
-            incident rerouting and rank components by predicted failure risk.
+            The AI model will analyze the network state immediately
+            after incident rerouting and estimate the potential
+            impact of cascading failures.
         </p>
     `}
 </div>

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "base_sha256": "c19a6e243d36d5e0e4050d4c8c4024a1cf86cfcb6e2c446e01b2deaf20521cf4",
+  "seed": 44,
+  "horizon": 12.0,
+  "overload_delay": 0.5,
+  "resolved_incidents": [
+    {
+      "id": "I1",
+      "cause": "hardware",
+      "kind": "nodes",
+      "target": "B",
+      "time": 2,
+      "severity": 1,
+      "duration": null,
+      "effect": {
+        "capacity_factor": 0.0,
+        "latency_factor": 1.0,
+        "reliability_factor": 1.0
+      },
+      "recovery_at": null
+    },
+    {
+      "id": "I2",
+      "cause": "link_degradation",
+      "kind": "links",
+      "target": "ET",
+      "time": 4,
+      "severity": 0.6,
+      "duration": 5.310183,
+      "effect": {
+        "capacity_factor": 0.4,
+        "latency_factor": 2.2,
+        "reliability_factor": 0.8200000000000001
+      },
+      "recovery_at": 9.310183
+    }
+  ],
+  "model_version": "0.1.0",
+  "complete": true,
+  "event_count": 11,
+  "final_state_sha256": "5830d29ac366cd4f3720a186958ffd40964c48cc68fcd7af0b745521353628df"
+}
